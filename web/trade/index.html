@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta name="robots" content="noindex"><meta charset="utf-8"><title>Barometer</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0f1417);--ink:light-dark(#13181b,#edf1f3);--dim:light-dark(#58646b,#9dabb2);--line:light-dark(#d3dade,#2b363c);--pale:light-dark(#eef2f4,#1a2226);--up:light-dark(#1769aa,#4c9fe0);--dn:light-dark(#c62828,#ef5b50);--flat:light-dark(#aeb8be,#5a686f);--band:light-dark(#13181b,#05080a);--on:light-dark(#fff,#0b1013)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}html{scroll-padding-top:64px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Barlow,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,.n{font-family:"Barlow Condensed","Arial Narrow",sans-serif;font-weight:600;line-height:1.05;margin:0}h2{font-size:34px}h3{font-size:24px}p{margin:0;max-width:66ch}
+button,input,select{font:inherit;color:inherit}button{min-height:44px;border:1px solid var(--line);background:var(--bg);border-radius:6px;padding:0 14px;cursor:pointer;font-weight:500}button:disabled{opacity:.45;cursor:default}
+input,select{min-height:44px;font-size:16px;border:1px solid var(--line);background:var(--bg);border-radius:6px;padding:0 12px;width:100%}:is(button,input,select,a):focus-visible{outline:3px solid var(--up);outline-offset:2px}
+button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}.main{background:var(--up);border-color:var(--up);color:var(--on)}
+a{color:var(--up)}small,.dim{color:var(--dim);font-size:14px}.scroll{overflow-x:auto;display:flex;gap:6px;scrollbar-width:none}.scroll>*{flex:none}[hidden]{display:none!important}.up{color:var(--up)}.dn{color:var(--dn)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+#band h1{flex:1 0 auto!important;min-width:max-content!important}#b-other,#b-plan,#b-irma,#b-day,#b-set{display:inline-flex;align-items:center;min-height:44px;padding:0 14px;border:1px solid #56636a;border-radius:6px;color:#fff;text-decoration:none;font-weight:500}#b-other[hidden]{display:none}</style></head><body data-other="/invest/" data-name="Investing">
+<style>
+#band{background:var(--band);color:#fff;padding:14px max(16px,calc((100vw - 1240px)/2)) 12px;display:flex;align-items:center;gap:6px 14px;flex-wrap:wrap}#band h1{font-size:34px;flex:1}#band a{color:inherit;text-decoration:none}#band small{color:#b9c4ca;flex:1 0 100%;order:9}@media(min-width:980px){#band h1{flex:none}#band small{flex:1;order:0}}#band button,#b-other,#b-plan,#b-irma,#b-day,#b-set{background:none;border:1px solid #56636a;color:#fff}claude-share{--claude-color:#fff;--claude-background:transparent;--claude-radius:6px;--claude-height:44px}#b-other{display:inline-flex;align-items:center;min-height:44px;padding:0 14px;border-radius:6px;font-weight:500}
+#wrap{display:grid;grid-template-columns:minmax(0,1fr);max-width:1240px;margin:auto}
+@media(min-width:980px){#wrap{grid-template-columns:400px minmax(0,1fr)}#side{border-right:1px solid var(--line);height:calc(100vh - 72px);overflow-y:auto;position:sticky;top:0}}
+#tabs{background:var(--band);padding:0 max(8px,calc((100vw - 1240px)/2 + 6px));display:flex;gap:2px;overflow-x:auto;scrollbar-width:none}#tabs a{flex:none;color:#b9c4ca;text-decoration:none;font-weight:500;padding:10px 9px 9px;border-bottom:3px solid transparent;min-height:46px}#tabs a[aria-current]{color:#fff;border-color:#4c9fe0}#tabs a:focus-visible{outline-offset:-3px}
+</style>
+<header id="band"><h1><a href="#">Barometer</a></h1><small id="asof">Loading prices</small><button id="b-scan" type="button" hidden>Live scan</button><a id="b-other" hidden></a><a id="b-plan" href="/plan/">Money plan</a><a id="b-irma" href="/irma/">Mrs. Irma</a><a id="b-day" href="/daybreak/">Daybreak</a><a id="b-set" href="/settings/">Settings</a><claude-share></claude-share></header>
+<nav id="tabs" aria-label="Pages"><a href="#">Markets</a><a href="#ideas">Ideas</a><a href="#evening">Evening trades</a><a href="#trades">My trades</a><a href="#challenge">Challenge</a><a href="#proof">Does it work?</a></nav>
+<div id="wrap">
+<style>
+#side{padding:14px 16px 40px}#q{margin-bottom:10px}#upd button{width:100%;margin-bottom:6px}#upd p:not(:empty){margin-bottom:8px}.nw{font-style:normal;font-size:13px;font-weight:500;border:1px solid var(--line);border-radius:4px;padding:0 5px;color:var(--dim)}#side .scroll{margin:0 -16px 8px;padding:0 16px}#sort{margin:2px 0 10px}
+#rows{list-style:none;margin:0;padding:0}#rows a{display:block;color:inherit;text-decoration:none;padding:10px 0 11px;border-bottom:1px solid var(--line)}#rows a[aria-current]{background:var(--pale);margin:0 -10px;padding-inline:10px}
+.r1{display:flex;gap:8px;align-items:baseline;margin-bottom:6px}.r1 b{font-size:17px;font-weight:600}.r1 span{flex:1;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.r1 i{font-style:normal;font-variant-numeric:tabular-nums}
+.tri{display:flex;height:26px;border-radius:4px;overflow:hidden;font:600 17px/26px "Barlow Condensed","Arial Narrow",sans-serif}.tri>*{text-align:center;color:var(--on);overflow:hidden}.tri+small{display:block;margin-top:4px}.tri .a{background:var(--dn)}.tri .b{background:var(--flat);color:light-dark(#13181b,#fff)}.tri .c{background:var(--up)}
+.key{display:flex;gap:14px;font-size:14px;color:var(--dim);margin:0 0 6px}.key b{display:inline-block;width:11px;height:11px;border-radius:2px;margin-right:5px}
+</style>
+<nav id="side" aria-label="Markets">
+<input id="q" type="search" placeholder="Search: euro, gold, Tesla, LVMH" aria-label="Search a market" autocomplete="off" enterkeyhint="search">
+<div class="scroll" id="hz" role="group" aria-label="Time ahead"></div>
+<div class="scroll" id="cl" role="group" aria-label="Kind of market"></div>
+<select id="sort" aria-label="Order of the list"><option value="main">Main markets first</option><option value="up">Most likely to rise first</option><option value="dn">Most likely to fall first</option><option value="fl">Most likely to stay flat first</option><option value="ev">Best result after costs first</option><option value="mv">Biggest expected moves first</option><option value="ct">Cheapest to trade first</option><option value="az">A to Z</option></select>
+<div id="upd"></div>
+<p class="key"><span><b style="background:var(--dn)"></b>Fall</span><span><b style="background:var(--flat)"></b>Flat</span><span><b style="background:var(--up)"></b>Rise</span></p>
+<ul id="rows"></ul><button id="more" type="button" hidden>Show more</button><div id="ask"></div>
+</nav>
+<style>
+#one{padding:14px 16px 60px}@media(min-width:980px){#one{padding:20px 16px 60px 32px}}
+#back{margin-bottom:8px}@media(min-width:980px){#back{display:none}}
+.top{display:flex;flex-wrap:wrap;gap:4px 14px;align-items:baseline}.top .n{font-size:30px;margin-left:auto}.act{display:flex;gap:8px;flex-wrap:wrap;margin:12px 0 6px}.act button{flex:1 1 150px}
+#gauge{display:block;width:100%;max-width:460px;margin:8px auto 0;height:auto}#gauge text{font-family:"Barlow Condensed","Arial Narrow",sans-serif;font-weight:600;fill:var(--ink)}
+.duo{display:grid;gap:26px 34px;margin-top:20px}@media(min-width:820px){.duo{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}}section>h3{margin-bottom:8px}#one section{margin-top:28px}#one .duo section{margin-top:0}
+.lad{display:grid;grid-template-columns:auto minmax(0,1fr) 46px;gap:5px 10px;align-items:center;font-variant-numeric:tabular-nums;margin-top:10px}.lad i{display:block;height:24px;border-radius:3px;font-style:normal}.lad b{text-align:right}.lad .now{grid-column:1/-1;border-top:2px solid var(--ink);padding-top:5px;margin:3px 0;font-weight:600;display:flex;justify-content:space-between;border-bottom:2px solid var(--ink);padding-bottom:5px}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:10px 0}.two label{font-size:14px;color:var(--dim)}.two input{color:var(--ink)}
+table{border-collapse:collapse;width:100%;font-variant-numeric:tabular-nums;font-size:15px}td:first-child{white-space:nowrap}th,td{text-align:right;padding:8px 4px;border-bottom:1px solid var(--line);font-weight:400}th{font-size:14px;color:var(--dim)}th:first-child,td:first-child{text-align:left}td b{font-weight:600}
+.op{padding:11px 0;border-bottom:1px solid var(--line)}.op>div{display:flex;justify-content:space-between;gap:10px;align-items:baseline}.op b{font-weight:600}.op em{font-style:normal;font-weight:600;white-space:nowrap}.op ul{margin:4px 0 0;padding-left:18px}.met{height:6px;border-radius:3px;background:var(--pale);position:relative;margin:7px 0}.met::before{content:"";position:absolute;left:50%;top:-3px;bottom:-3px;width:1px;background:var(--dim)}.met i{position:absolute;top:0;bottom:0;border-radius:3px}
+.pair{display:flex;gap:6px}.pair select{width:84px;flex:none;padding:0 6px}.pair input{flex:1}.ln{border:0;background:none;color:var(--up);padding:0 4px;min-height:36px;text-decoration:underline;font-weight:400}.big{font:600 34px/1.1 "Barlow Condensed","Arial Narrow",sans-serif;margin:12px 0 8px}
+dl{margin:10px 0 0}dl>div{display:flex;justify-content:space-between;gap:12px;padding:7px 0;border-bottom:1px solid var(--line)}dt{color:var(--dim)}dd{margin:0;text-align:right;font-variant-numeric:tabular-nums}
+.br{display:block;height:14px;border-radius:3px;background:var(--up);min-width:2px;font-style:normal}.hb{display:grid;grid-template-columns:minmax(80px,30%) minmax(0,1fr) auto;gap:10px;align-items:center;padding:5px 0}.hb span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.hb b{font-variant-numeric:tabular-nums;font-weight:600}
+.hrs{display:grid;grid-template-columns:repeat(24,1fr);gap:2px;height:96px;margin-top:8px}.hrs span{display:flex;flex-direction:column;justify-content:flex-end;height:100%;overflow:visible}.hrs i{display:block;background:var(--flat);border-radius:2px 2px 0 0;min-height:1px;flex:none;max-height:76px}.hrs small{height:20px;font-size:12px;line-height:20px;white-space:nowrap}
+.yrs{display:grid;grid-template-columns:repeat(21,1fr);gap:2px;height:150px;margin:12px 0 6px}.yrs span{position:relative}.yrs i{position:absolute;left:0;right:0;border-radius:2px}.yrs small{position:absolute;bottom:-2px;left:0;right:0;text-align:center;font-size:11px}
+.rank{list-style:none;margin:0;padding:0}.rank>li{display:grid;grid-template-columns:34px minmax(0,1fr);gap:0 8px;padding:14px 0;border-top:1px solid var(--line)}.rank>li>.n{font-size:34px;color:var(--dim)}.rank p{margin-top:2px}.rank .rt{display:flex;justify-content:space-between;gap:12px;align-items:baseline;font-size:18px;margin:0}.rt .n{font-size:28px;white-space:nowrap;flex:none}.rank .rl,.rank .rt{max-width:none}.rb{position:relative;display:flex;height:12px;margin:10px 0 4px}.rb i:first-child{border-radius:6px 0 0 6px}.rb i{border-right:2px solid var(--bg)}.rb i+i{border-radius:0 6px 6px 0;border:0}.rb em{position:absolute;top:-4px;width:4px;height:20px;margin-left:-2px;border-radius:2px;background:var(--ink);box-shadow:0 0 0 2px var(--bg)}.rl{display:flex;justify-content:space-between;gap:10px;font-size:14px;color:var(--dim);font-variant-numeric:tabular-nums}.rl b{color:var(--ink);font-weight:600}.rl span+span{text-align:right}.rank details,.mr{margin-top:6px}.rank summary,.mr>summary{cursor:pointer;color:var(--up);min-height:36px;display:flex;align-items:center}
+.note{padding:12px 14px;background:var(--pale);border-radius:6px;margin-top:12px}.card{border-top:3px solid var(--ink);padding-top:12px}.ops{columns:2 360px;column-gap:34px}.ops .op{break-inside:avoid}
+#note{padding:12px 14px;background:var(--pale);border-radius:6px;margin-top:10px}#note:empty{display:none}
+</style>
+<main id="one"></main>
+</div>
+<link rel="stylesheet" href="../tool/tool.css" media="not all" id="tc"><script src="../tool/side.js"></script><script src="../tool/shim.js"></script>
+<script src="engine.js"></script>
+<script src="opinions.js"></script>
+<script src="desk.js"></script>
+<script src="scan.js"></script>
+<script src="app.js"></script>
+</body></html>

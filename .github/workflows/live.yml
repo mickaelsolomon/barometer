@@ -1,0 +1,160 @@
+name: Live data
+on:
+  schedule:
+    - cron: "7,37 * * * *"
+  workflow_dispatch:
+    inputs:
+      wait:
+        description: Seconds before the robot asks for its next run
+        default: ""
+      bots:
+        description: Write 1 to replay the bots now
+        default: ""
+      look:
+        description: Write 1 to leave a locked copy of the app's files in the branch "state"
+        default: ""
+  push:
+    branches: [main]
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+  actions: write
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    concurrency:
+      group: live
+      cancel-in-progress: false
+    outputs:
+      chain: ${{ steps.robot.outputs.chain }}
+      bots: ${{ steps.robot.outputs.bots }}
+    timeout-minutes: 28
+    environment:
+      name: github-pages
+      url: ${{ steps.page.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: What the robot remembers
+        uses: actions/cache/restore@v4
+        with:
+          path: state
+          key: memory-${{ github.run_id }}-${{ github.run_attempt }}
+          restore-keys: memory-
+      - name: Its record, locked in the branch "state"
+        run: |
+          mkdir -p state old
+          git fetch -q --depth=1 origin state && git archive FETCH_HEAD | tar -x -C old || echo "no record yet"
+          rm -f state/push state/chain state/botsgo; ls -la state
+      - name: The bots' last results
+        uses: actions/cache/restore@v4
+        with:
+          path: botsout
+          key: botsout-${{ github.run_id }}-${{ github.run_attempt }}
+          restore-keys: botsout-
+      - name: Read the markets and work out the odds
+        id: robot
+        run: |
+          mkdir -p site && cp -r web/. site/
+          node --max-old-space-size=6000 robot/robot.mjs
+          if [ -f state/botsgo ]; then echo "bots=1" >> "$GITHUB_OUTPUT"; rm -f state/botsgo; fi
+          if [ -f state/chain ]; then echo "chain=$(tr -dc 0-9 < state/chain)" >> "$GITHUB_OUTPUT"; rm -f state/chain; else echo "chain=0" >> "$GITHUB_OUTPUT"; fi
+      - name: Remember
+        if: ${{ always() && steps.robot.outcome != 'skipped' }}
+        uses: actions/cache/save@v4
+        with:
+          path: state
+          key: memory-${{ github.run_id }}-${{ github.run_attempt }}
+      - name: Keep the record in the repository, locked
+        # only locked files leave this machine: for the robot's own key and for the owner's password. A record locked for an older key of the robot stays there
+        env:
+          LOOK: ${{ inputs.look }}
+        run: |
+          keep() {
+            me=$(sha256sum state/bots.pub | cut -c1-8) && [ -s record.bin ] && rm -rf /tmp/keep && mkdir -p /tmp/keep &&
+            { cp old/record-*.bin /tmp/keep/ 2>/dev/null || true; } && cp record.bin "/tmp/keep/record-$me.bin" && cp state/bots.pub /tmp/keep/ &&
+            if [ "$LOOK" = 1 ]; then mkdir /tmp/keep/look && cp site/d/ver.json site/d/now site/d/check site/d/bots /tmp/keep/look/; fi &&
+            cd /tmp/keep && git init -q -b state && git config user.name "Barometer robot" && git config user.email "robot@users.noreply.github.com" && git add -A && git commit -qm "The record so far, locked" && git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" state
+          }
+          if [ -f state/push ] || [ "$LOOK" = 1 ]; then keep || echo "::warning::The record was not kept this time"; fi
+      - name: Stay awake
+        run: | # GitHub stops the schedule of a repository where nothing happens for 60 days
+          if [ $(( $(date +%s) - $(git log -1 --format=%ct) )) -gt 3000000 ]; then
+            git config user.name "Barometer robot"; git config user.email "robot@users.noreply.github.com"
+            git commit -q --allow-empty -m "Still running [skip ci]" && git push -q origin HEAD:main || true
+          fi
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: site
+      - id: page
+        uses: actions/deploy-pages@v4
+  next:
+    # every run asks for the next one: GitHub's own clock skips hours at a time. A new run replaces the one that sleeps
+    needs: refresh
+    if: ${{ always() && needs.refresh.result != 'cancelled' && needs.refresh.outputs.chain != '0' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    concurrency:
+      group: next
+      cancel-in-progress: true
+    steps:
+      - run: |
+          case "$WAIT" in ""|*[!0-9]*) WAIT=1380;; esac
+          sleep "$WAIT"
+          gh workflow run live.yml --ref main --repo "${{ github.repository }}"
+        env:
+          WAIT: ${{ inputs.wait || needs.refresh.outputs.chain }}
+          GH_TOKEN: ${{ github.token }}
+  bots:
+    # once per trading day: the bots replayed on the new prices. Their rules and their history are locked in the branch "bots"; only this robot has the key
+    needs: refresh
+    if: ${{ needs.refresh.result == 'success' && (needs.refresh.outputs.bots == '1' || inputs.bots == '1') }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 345
+    concurrency:
+      group: bots
+      cancel-in-progress: false
+    env:
+      BLSTATE: ${{ github.workspace }}/botsmem
+      BLOUT: ${{ github.workspace }}/botsout
+    steps:
+      - name: The key
+        uses: actions/cache/restore@v4
+        with:
+          path: state
+          key: memory-none-${{ github.run_id }}
+          restore-keys: memory-
+      - name: The prices kept so far
+        uses: actions/cache/restore@v4
+        with:
+          path: botsmem
+          key: botsmem-${{ github.run_id }}-${{ github.run_attempt }}
+          restore-keys: botsmem-
+      - name: Open the rules
+        run: |
+          set -euo pipefail
+          git init -q pack && cd pack && git fetch -q --depth=1 "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" bots && git archive FETCH_HEAD | tar -x && cd ..
+          openssl pkeyutl -decrypt -inkey state/bots.key -pkeyopt rsa_padding_mode:oaep -in pack/bots.k -out /tmp/k
+          sudo mkdir -p /home/claude && sudo chown "$USER" /home/claude
+          openssl enc -d -aes-256-cbc -pbkdf2 -in pack/bots.bin -pass file:/tmp/k | tar -xJ -C /home/claude --strip-components=2 2>/tmp/e || { echo "the pack did not open"; tail -1 /tmp/e | cut -c1-90; exit 1; }
+          rm -rf /tmp/k pack state; bash /home/claude/bl/make.sh; pip install -q numpy pandas numba
+          mkdir -p botsmem botsout; ls botsmem | wc -l
+      - name: Pairs, gold, US indices and coins
+        id: quick
+        run: python3 -W ignore /home/claude/bl/bots.py quick 2>/tmp/err || { tail -1 /tmp/err | cut -c1-160; exit 1; }
+      - uses: actions/cache/save@v4
+        with:
+          path: botsout
+          key: botsout-${{ github.run_id }}-${{ github.run_attempt }}-1
+      - name: The other products, slowly
+        if: ${{ always() && steps.quick.outcome != 'skipped' }}
+        run: python3 -W ignore /home/claude/bl/bots.py slow 2>/tmp/err || { tail -1 /tmp/err | cut -c1-160; exit 1; }
+      - uses: actions/cache/save@v4
+        with:
+          path: botsout
+          key: botsout-${{ github.run_id }}-${{ github.run_attempt }}-2
+      - if: ${{ always() && steps.quick.outcome != 'skipped' }}
+        uses: actions/cache/save@v4
+        with:
+          path: botsmem
+          key: botsmem-${{ github.run_id }}-${{ github.run_attempt }}
