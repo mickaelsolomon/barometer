@@ -1,0 +1,268 @@
+[
+{
+"ID": "yce_all",
+"U": "https://query1.finance.yahoo.com/ws/screeners/v1/finance/calendar-events?countPerDay=200&economicEventsHighImportanceOnly=false&economicEventsRegionFilter=&endDate=1799539200000&modules=economicEvents&startDate=1798416000000&tradingCalendar=XNYS&lang=en-US&region=US",
+"B": "",
+"Pass": 1,
+"Max": 4000000
+},
+{
+"ID": "yce_hi",
+"U": "https://query1.finance.yahoo.com/ws/screeners/v1/finance/calendar-events?countPerDay=200&economicEventsHighImportanceOnly=true&economicEventsRegionFilter=&endDate=1799539200000&modules=economicEvents&startDate=1798416000000&tradingCalendar=XNYS&lang=en-US&region=US",
+"B": "",
+"Pass": 1,
+"Max": 4000000
+},
+{
+"ID": "yce_past",
+"U": "https://query1.finance.yahoo.com/ws/screeners/v1/finance/calendar-events?countPerDay=200&economicEventsHighImportanceOnly=true&economicEventsRegionFilter=&endDate=1797811200000&modules=economicEvents&startDate=1797206400000&tradingCalendar=XNYS&lang=en-US&region=US",
+"B": "",
+"Pass": 1,
+"Max": 4000000
+},
+{
+"ID": "yce_earn",
+"U": "https://query1.finance.yahoo.com/ws/screeners/v1/finance/calendar-events?countPerDay=200&economicEventsHighImportanceOnly=false&economicEventsRegionFilter=&endDate=1800057600000&modules=earnings&startDate=1799625600000&tradingCalendar=XNYS&lang=en-US&region=US",
+"B": "",
+"Pass": 1,
+"Max": 4000000
+},
+{
+"ID": "ofr",
+"U": "https://www.financialresearch.gov/financial-stress-index/data/fsi.csv",
+"B": "",
+"Pass": 0,
+"Max": 4000000
+},
+{
+"ID": "poly_e",
+"U": "https://gamma-api.polymarket.com/events?closed=false&order=volume24hr&ascending=false&limit=14&tag_slug=economy",
+"B": "",
+"Pass": 0,
+"Max": 4000000
+},
+{
+"ID": "poly_fin",
+"U": "https://gamma-api.polymarket.com/events?closed=false&order=volume24hr&ascending=false&limit=14&tag_slug=finance",
+"B": "",
+"Pass": 0,
+"Max": 4000000
+},
+{
+"ID": "poly_geo",
+"U": "https://gamma-api.polymarket.com/events?closed=false&order=volume24hr&ascending=false&limit=14&tag_slug=geopolitics",
+"B": "",
+"Pass": 0,
+"Max": 4000000
+},
+{
+"ID": "eia_i",
+"U": "https://ir.eia.gov/wpsr/",
+"B": "",
+"Pass": 0,
+"Max": 400000
+},
+{
+"ID": "eia_j",
+"U": "https://ir.eia.gov/",
+"B": "",
+"Pass": 0,
+"Max": 300000
+},
+{
+"ID": "eia_k",
+"U": "https://www.eia.gov/petroleum/supply/weekly/",
+"B": "",
+"Pass": 0,
+"Max": 300000
+},
+{
+"ID": "eia_l",
+"U": "https://ir.eia.gov/wpsr/wpsr.json",
+"B": "",
+"Pass": 0,
+"Max": 300000
+},
+{
+"ID": "ny_rates",
+"U": "https://markets.newyorkfed.org/api/rates/all/search.json?startDate=2026-11-20&endDate=2026-12-31&type=rate",
+"B": "",
+"Pass": 0,
+"Max": 4000000
+},
+{
+"ID": "kal_KXRECSSNBER",
+"U": "https://api.elections.kalshi.com/trade-api/v2/events?with_nested_markets=true&status=open&limit=5&series_ticker=KXRECSSNBER",
+"B": "",
+"Pass": 0,
+"Max": 300000
+},
+{
+"ID": "kal_KXU3",
+"U": "https://api.elections.kalshi.com/trade-api/v2/events?with_nested_markets=true&status=open&limit=5&series_ticker=KXU3",
+"B": "",
+"Pass": 0,
+"Max": 300000
+},
+{
+"ID": "kal_KXGDP",
+"U": "https://api.elections.kalshi.com/trade-api/v2/events?with_nested_markets=true&status=open&limit=5&series_ticker=KXGDP",
+"B": "",
+"Pass": 0,
+"Max": 300000
+},
+{
+"ID": "kal_KXECBDECISION",
+"U": "https://api.elections.kalshi.com/trade-api/v2/events?with_nested_markets=true&status=open&limit=5&series_ticker=KXECBDECISION",
+"B": "",
+"Pass": 0,
+"Max": 300000
+},
+{
+"ID": "kal_KXRATECUTCOUNT",
+"U": "https://api.elections.kalshi.com/trade-api/v2/events?with_nested_markets=true&status=open&limit=5&series_ticker=KXRATECUTCOUNT",
+"B": "",
+"Pass": 0,
+"Max": 300000
+},
+{
+"ID": "dt_rates_today",
+"U": "https://pddata.dtcc.com/ppd/api/search/webdisplay",
+"B": "{\"jurisdiction\": \"CFTC\", \"assetClass\": \"RATES\", \"currency\": \"USD\", \"minNotionalAmount\": \"250000000\", \"maxNotionalAmount\": \"999999999999999\", \"displayType\": \"w\", \"disseminationDateTimeLow\": \"2026-12-31T00:00:00.000Z\", \"disseminationDateTimeHigh\": \"2026-12-31T23:59:59.999Z\", \"productId\": null, \"underlyingAsset\": null, \"upi\": null, \"upiShortName\": null, \"name\": null, \"searchIndicator\": \"post\"}",
+"Pass": 0,
+"Max": 4000000
+},
+{
+"ID": "dt_cr_usd",
+"U": "https://pddata.dtcc.com/ppd/api/search/webdisplay",
+"B": "{\"jurisdiction\": \"CFTC\", \"assetClass\": \"CREDITS\", \"currency\": \"USD\", \"minNotionalAmount\": \"25000000\", \"maxNotionalAmount\": \"999999999999999\", \"displayType\": \"w\", \"disseminationDateTimeLow\": \"2026-12-30T00:00:00.000Z\", \"disseminationDateTimeHigh\": \"2026-12-31T23:59:59.999Z\", \"productId\": null, \"underlyingAsset\": null, \"upi\": null, \"upiShortName\": null, \"name\": null, \"searchIndicator\": \"post\"}",
+"Pass": 0,
+"Max": 4000000
+},
+{
+"ID": "dt_rates_u30",
+"U": "https://pddata.dtcc.com/ppd/api/search/webdisplay",
+"B": "{\"jurisdiction\": \"CFTC\", \"assetClass\": \"RATES\", \"currency\": \"USD\", \"minNotionalAmount\": \"100000000\", \"maxNotionalAmount\": \"999999999999999\", \"displayType\": \"w\", \"disseminationDateTimeLow\": \"2026-12-30T00:00:00.000Z\", \"disseminationDateTimeHigh\": \"2026-12-31T23:59:59.999Z\", \"productId\": null, \"underlyingAsset\": null, \"upi\": null, \"upiShortName\": \"NA/Swap OIS USD-SOFR-OIS Compound\", \"name\": null, \"searchIndicator\": \"post\"}",
+"Pass": 0,
+"Max": 4000000
+},
+{
+"ID": "yqs_jpm",
+"U": "https://query1.finance.yahoo.com/v10/finance/quoteSummary/JPM?modules=assetProfile,summaryDetail,price,quoteType,defaultKeyStatistics,financialData,calendarEvents,earnings,earningsHistory,earningsTrend,recommendationTrend,upgradeDowngradeHistory,institutionOwnership,fundOwnership,majorHoldersBreakdown,insiderTransactions,netSharePurchaseActivity,secFilings",
+"B": "",
+"Pass": 1,
+"Max": 4000000
+},
+{
+"ID": "yqs_7203",
+"U": "https://query1.finance.yahoo.com/v10/finance/quoteSummary/7203.T?modules=assetProfile,summaryDetail,price,quoteType,defaultKeyStatistics,financialData,calendarEvents,earnings,earningsHistory,earningsTrend,recommendationTrend,upgradeDowngradeHistory,institutionOwnership,fundOwnership,majorHoldersBreakdown,insiderTransactions,netSharePurchaseActivity,secFilings",
+"B": "",
+"Pass": 1,
+"Max": 4000000
+},
+{
+"ID": "yqs_vod",
+"U": "https://query1.finance.yahoo.com/v10/finance/quoteSummary/VOD.L?modules=assetProfile,summaryDetail,price,quoteType,defaultKeyStatistics,financialData,calendarEvents,earnings,earningsHistory,earningsTrend,recommendationTrend,upgradeDowngradeHistory,institutionOwnership,fundOwnership,majorHoldersBreakdown,insiderTransactions,netSharePurchaseActivity,secFilings",
+"B": "",
+"Pass": 1,
+"Max": 4000000
+},
+{
+"ID": "cnbc_c0",
+"U": "https://quote.cnbc.com/quote-html-webservice/restQuote/symbolType/symbol?symbols=DE1M-DE%7CDE3M-DE%7CDE6M-DE%7CDE1Y-DE%7CDE2Y-DE%7CDE3Y-DE%7CDE4Y-DE%7CDE5Y-DE%7CDE6Y-DE%7CDE7Y-DE%7CDE8Y-DE%7CDE9Y-DE%7CDE10Y-DE%7CDE15Y-DE%7CDE20Y-DE%7CDE25Y-DE%7CDE30Y-DE%7CDE40Y-DE%7CDE50Y-DE%7CFR1M-FR%7CFR3M-FR%7CFR6M-FR%7CFR1Y-FR%7CFR2Y-FR%7CFR3Y-FR%7CFR4Y-FR%7CFR5Y-FR%7CFR6Y-FR%7CFR7Y-FR%7CFR8Y-FR%7CFR9Y-FR%7CFR10Y-FR%7CFR15Y-FR%7CFR20Y-FR%7CFR25Y-FR%7CFR30Y-FR%7CFR40Y-FR%7CFR50Y-FR%7CIT1M-IT%7CIT3M-IT%7CIT6M-IT%7CIT1Y-IT%7CIT2Y-IT%7CIT3Y-IT%7CIT4Y-IT%7CIT5Y-IT%7CIT6Y-IT%7CIT7Y-IT%7CIT8Y-IT%7CIT9Y-IT&requestMethod=itv&noform=1&partnerId=2&fund=1&exthrs=1&output=json&events=1",
+"B": "",
+"Pass": 0,
+"Max": 4000000
+},
+{
+"ID": "cnbc_c1",
+"U": "https://quote.cnbc.com/quote-html-webservice/restQuote/symbolType/symbol?symbols=IT10Y-IT%7CIT15Y-IT%7CIT20Y-IT%7CIT25Y-IT%7CIT30Y-IT%7CIT40Y-IT%7CIT50Y-IT%7CGB1M-GB%7CGB3M-GB%7CGB6M-GB%7CGB1Y-GB%7CGB2Y-GB%7CGB3Y-GB%7CGB4Y-GB%7CGB5Y-GB%7CGB6Y-GB%7CGB7Y-GB%7CGB8Y-GB%7CGB9Y-GB%7CGB10Y-GB%7CGB15Y-GB%7CGB20Y-GB%7CGB25Y-GB%7CGB30Y-GB%7CGB40Y-GB%7CGB50Y-GB%7CJP1M-JP%7CJP3M-JP%7CJP6M-JP%7CJP1Y-JP%7CJP2Y-JP%7CJP3Y-JP%7CJP4Y-JP%7CJP5Y-JP%7CJP6Y-JP%7CJP7Y-JP%7CJP8Y-JP%7CJP9Y-JP%7CJP10Y-JP%7CJP15Y-JP%7CJP20Y-JP%7CJP25Y-JP%7CJP30Y-JP%7CJP40Y-JP%7CJP50Y-JP%7CES1M-ES%7CES3M-ES%7CES6M-ES%7CES1Y-ES%7CES2Y-ES&requestMethod=itv&noform=1&partnerId=2&fund=1&exthrs=1&output=json&events=1",
+"B": "",
+"Pass": 0,
+"Max": 4000000
+},
+{
+"ID": "cnbc_c2",
+"U": "https://quote.cnbc.com/quote-html-webservice/restQuote/symbolType/symbol?symbols=ES3Y-ES%7CES4Y-ES%7CES5Y-ES%7CES6Y-ES%7CES7Y-ES%7CES8Y-ES%7CES9Y-ES%7CES10Y-ES%7CES15Y-ES%7CES20Y-ES%7CES25Y-ES%7CES30Y-ES%7CES40Y-ES%7CES50Y-ES%7CCA1M-CA%7CCA3M-CA%7CCA6M-CA%7CCA1Y-CA%7CCA2Y-CA%7CCA3Y-CA%7CCA4Y-CA%7CCA5Y-CA%7CCA6Y-CA%7CCA7Y-CA%7CCA8Y-CA%7CCA9Y-CA%7CCA10Y-CA%7CCA15Y-CA%7CCA20Y-CA%7CCA25Y-CA%7CCA30Y-CA%7CCA40Y-CA%7CCA50Y-CA%7CAU1M-AU%7CAU3M-AU%7CAU6M-AU%7CAU1Y-AU%7CAU2Y-AU%7CAU3Y-AU%7CAU4Y-AU%7CAU5Y-AU%7CAU6Y-AU%7CAU7Y-AU%7CAU8Y-AU%7CAU9Y-AU%7CAU10Y-AU%7CAU15Y-AU%7CAU20Y-AU%7CAU25Y-AU%7CAU30Y-AU&requestMethod=itv&noform=1&partnerId=2&fund=1&exthrs=1&output=json&events=1",
+"B": "",
+"Pass": 0,
+"Max": 4000000
+},
+{
+"ID": "cnbc_c3",
+"U": "https://quote.cnbc.com/quote-html-webservice/restQuote/symbolType/symbol?symbols=AU40Y-AU%7CAU50Y-AU%7CCH1M-CH%7CCH3M-CH%7CCH6M-CH%7CCH1Y-CH%7CCH2Y-CH%7CCH3Y-CH%7CCH4Y-CH%7CCH5Y-CH%7CCH6Y-CH%7CCH7Y-CH%7CCH8Y-CH%7CCH9Y-CH%7CCH10Y-CH%7CCH15Y-CH%7CCH20Y-CH%7CCH25Y-CH%7CCH30Y-CH%7CCH40Y-CH%7CCH50Y-CH%7CCN1M-CN%7CCN3M-CN%7CCN6M-CN%7CCN1Y-CN%7CCN2Y-CN%7CCN3Y-CN%7CCN4Y-CN%7CCN5Y-CN%7CCN6Y-CN%7CCN7Y-CN%7CCN8Y-CN%7CCN9Y-CN%7CCN10Y-CN%7CCN15Y-CN%7CCN20Y-CN%7CCN25Y-CN%7CCN30Y-CN%7CCN40Y-CN%7CCN50Y-CN&requestMethod=itv&noform=1&partnerId=2&fund=1&exthrs=1&output=json&events=1",
+"B": "",
+"Pass": 0,
+"Max": 4000000
+},
+{
+"ID": "hyp_pred",
+"U": "https://api.hyperliquid.xyz/info",
+"B": "{\"type\":\"predictedFundings\"}",
+"Pass": 0,
+"Max": 4000000
+},
+{
+"ID": "ytrend_fr",
+"U": "https://query1.finance.yahoo.com/v1/finance/trending/FR?count=20",
+"B": "",
+"Pass": 0,
+"Max": 4000000
+},
+{
+"ID": "oi_buy",
+"U": "http://openinsider.com/latest-insider-purchases-25k",
+"B": "",
+"Pass": 0,
+"Max": 500000
+},
+{
+"ID": "oi_off",
+"U": "http://openinsider.com/top-officer-purchases-of-the-month",
+"B": "",
+"Pass": 0,
+"Max": 400000
+},
+{
+"ID": "fin_day",
+"U": "https://cdn.finra.org/equity/regsho/daily/CNMSshvol20261230.txt",
+"B": "",
+"Pass": 0,
+"Max": 4000000
+},
+{
+"ID": "fin_shrt",
+"U": "https://cdn.finra.org/equity/otcmarket/biweekly/shrt20261215.csv",
+"B": "",
+"Pass": 0,
+"Max": 4000000
+},
+{
+"ID": "ysp2y",
+"U": "https://query1.finance.yahoo.com/v7/finance/spark?symbols=%5EGSPC%2C%5EDJI%2C%5EIXIC%2C%5ERUT%2C%5EGSPTSE%2C%5EBVSP%2C%5EMXX%2C%5ESTOXX50E%2C%5ESTOXX%2C%5EFTSE%2C%5EGDAXI%2C%5EFCHI%2CFTSEMIB.MI%2C%5EIBEX%2C%5ESSMI%2C%5EAEX%2CEURUSD%3DX%2CJPY%3DX%2CGC%3DF%2CBTC-USD&range=2y&interval=1d",
+"B": "",
+"Pass": 0,
+"Max": 4000000
+},
+{
+"ID": "ychart_ev",
+"U": "https://query1.finance.yahoo.com/v8/finance/chart/AAPL?period1=1500000000&period2=1798800000&interval=1d&events=div,splits,earn",
+"B": "",
+"Pass": 0,
+"Max": 4000000
+},
+{
+"ID": "llama_h",
+"U": "https://stablecoins.llama.fi/stablecoincharts/all",
+"B": "",
+"Pass": 0,
+"Max": 4000000
+},
+{
+"ID": "bls2",
+"U": "https://api.bls.gov/publicAPI/v2/timeseries/data/",
+"B": "{\"seriesid\": [\"CUUR0000SA0L1E\", \"CUUR0000SAH1\", \"CUUR0000SAF1\", \"CUUR0000SA0E\", \"CUUR0000SETA01\", \"CUUR0000SETA02\", \"CUUR0000SAM\", \"CUUR0000SAS4\"], \"startyear\": \"2025\", \"endyear\": \"2026\"}",
+"Pass": 0,
+"Max": 4000000
+}
+]
