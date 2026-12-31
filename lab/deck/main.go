@@ -5,6 +5,7 @@ import (
 	"bytes"
 	"compress/gzip"
 	"crypto/sha1"
+	"crypto/tls"
 	"encoding/json"
 	"fmt"
 	"html"
@@ -29,6 +30,7 @@ const agent = "Mozilla/5.0 (compatible; Quarterdeck/1.0)"
 
 var jar, _ = cookiejar.New(nil)
 var client = &http.Client{Jar: jar, Timeout: 60 * time.Second}
+var old = &http.Client{Timeout: 60 * time.Second, Transport: &http.Transport{Proxy: http.ProxyFromEnvironment, TLSNextProto: map[string]func(string, *tls.Conn) http.RoundTripper{}}} // for a site that drops the newer protocol
 
 func do(m, u, body, ty, ua string) (int, []byte, http.Header, error) {
 	var in io.Reader
@@ -45,7 +47,11 @@ func do(m, u, body, ty, ua string) (int, []byte, http.Header, error) {
 	if ty != "" {
 		r.Header.Set("Content-Type", ty)
 	}
-	s, e := client.Do(r)
+	c := client
+	if strings.Contains(u, "stlouisfed") {
+		c = old
+	}
+	s, e := c.Do(r)
 	if e != nil {
 		return 0, nil, nil, e
 	}

@@ -1,285 +1,5 @@
 [
 {
-"ID": "yq",
-"U": "https://query1.finance.yahoo.com/v7/finance/quote?symbols=AAPL,MC.PA,EURUSD=X,GC=F,%5EGSPC,BTC-USD,SPY,%5ETNX,NOVO-B.CO,7203.T,DX-Y.NYB,VFIAX",
-"B": "",
-"Pass": 1,
-"Max": 4000000
-},
-{
-"ID": "yqs_aapl",
-"U": "https://query1.finance.yahoo.com/v10/finance/quoteSummary/AAPL?modules=assetProfile,summaryDetail,price,quoteType,defaultKeyStatistics,financialData,calendarEvents,earnings,earningsHistory,earningsTrend,recommendationTrend,upgradeDowngradeHistory,institutionOwnership,fundOwnership,majorHoldersBreakdown,insiderHolders,insiderTransactions,netSharePurchaseActivity,secFilings,esgScores,indexTrend,industryTrend,sectorTrend,majorDirectHolders,pageViews,futuresChain",
-"B": "",
-"Pass": 1,
-"Max": 4000000
-},
-{
-"ID": "yqs_mc",
-"U": "https://query1.finance.yahoo.com/v10/finance/quoteSummary/MC.PA?modules=assetProfile,summaryDetail,price,quoteType,defaultKeyStatistics,financialData,calendarEvents,earnings,earningsHistory,earningsTrend,recommendationTrend,upgradeDowngradeHistory,institutionOwnership,fundOwnership,majorHoldersBreakdown,insiderHolders,insiderTransactions,netSharePurchaseActivity,secFilings,esgScores,indexTrend,industryTrend,sectorTrend,majorDirectHolders,pageViews,futuresChain",
-"B": "",
-"Pass": 1,
-"Max": 4000000
-},
-{
-"ID": "yqs_spy",
-"U": "https://query1.finance.yahoo.com/v10/finance/quoteSummary/SPY?modules=topHoldings,fundProfile,fundPerformance,summaryDetail,defaultKeyStatistics,assetProfile,price,quoteType",
-"B": "",
-"Pass": 1,
-"Max": 4000000
-},
-{
-"ID": "yqs_cl",
-"U": "https://query1.finance.yahoo.com/v10/finance/quoteSummary/CL=F?modules=futuresChain,summaryDetail,price",
-"B": "",
-"Pass": 1,
-"Max": 4000000
-},
-{
-"ID": "yopt",
-"U": "https://query1.finance.yahoo.com/v7/finance/options/AAPL",
-"B": "",
-"Pass": 1,
-"Max": 4000000
-},
-{
-"ID": "yscr_us",
-"U": "https://query1.finance.yahoo.com/v1/finance/screener?formatted=false&lang=en-US&region=US",
-"B": "{\"offset\": 0, \"size\": 250, \"sortField\": \"intradaymarketcap\", \"sortType\": \"DESC\", \"quoteType\": \"EQUITY\", \"query\": {\"operator\": \"AND\", \"operands\": [{\"operator\": \"EQ\", \"operands\": [\"region\", \"us\"]}, {\"operator\": \"GT\", \"operands\": [\"intradaymarketcap\", 2000000000]}]}, \"userId\": \"\", \"userIdType\": \"guid\"}",
-"Pass": 1,
-"Max": 4000000
-},
-{
-"ID": "yscr_tech",
-"U": "https://query1.finance.yahoo.com/v1/finance/screener?formatted=false&lang=en-US&region=US",
-"B": "{\"offset\": 0, \"size\": 60, \"sortField\": \"intradaymarketcap\", \"sortType\": \"DESC\", \"quoteType\": \"EQUITY\", \"query\": {\"operator\": \"AND\", \"operands\": [{\"operator\": \"EQ\", \"operands\": [\"region\", \"us\"]}, {\"operator\": \"EQ\", \"operands\": [\"sector\", \"Technology\"]}]}, \"userId\": \"\", \"userIdType\": \"guid\"}",
-"Pass": 1,
-"Max": 4000000
-},
-{
-"ID": "yscr_fr",
-"U": "https://query1.finance.yahoo.com/v1/finance/screener?formatted=false&lang=en-US&region=US",
-"B": "{\"offset\": 0, \"size\": 50, \"sortField\": \"intradaymarketcap\", \"sortType\": \"DESC\", \"quoteType\": \"EQUITY\", \"query\": {\"operator\": \"AND\", \"operands\": [{\"operator\": \"OR\", \"operands\": [{\"operator\": \"EQ\", \"operands\": [\"region\", \"fr\"]}, {\"operator\": \"EQ\", \"operands\": [\"region\", \"de\"]}]}, {\"operator\": \"BTWN\", \"operands\": [\"peratio.lasttwelvemonths\", 0, 15]}, {\"operator\": \"GT\", \"operands\": [\"returnonequity.lasttwelvemonths\", 15]}]}, \"userId\": \"\", \"userIdType\": \"guid\"}",
-"Pass": 1,
-"Max": 4000000
-},
-{
-"ID": "yscr_etf",
-"U": "https://query1.finance.yahoo.com/v1/finance/screener?formatted=false&lang=en-US&region=US",
-"B": "{\"offset\": 0, \"size\": 25, \"sortField\": \"fundnetassets\", \"sortType\": \"DESC\", \"quoteType\": \"ETF\", \"query\": {\"operator\": \"AND\", \"operands\": [{\"operator\": \"EQ\", \"operands\": [\"region\", \"us\"]}]}, \"userId\": \"\", \"userIdType\": \"guid\"}",
-"Pass": 1,
-"Max": 4000000
-},
-{
-"ID": "ypre_day_gainers",
-"U": "https://query1.finance.yahoo.com/v1/finance/screener/predefined/saved?scrIds=day_gainers&count=30&formatted=false",
-"B": "",
-"Pass": 0,
-"Max": 800000
-},
-{
-"ID": "ypre_most_shorted_stocks",
-"U": "https://query1.finance.yahoo.com/v1/finance/screener/predefined/saved?scrIds=most_shorted_stocks&count=30&formatted=false",
-"B": "",
-"Pass": 0,
-"Max": 800000
-},
-{
-"ID": "ypre_all_cryptocurrencies_us",
-"U": "https://query1.finance.yahoo.com/v1/finance/screener/predefined/saved?scrIds=all_cryptocurrencies_us&count=30&formatted=false",
-"B": "",
-"Pass": 0,
-"Max": 800000
-},
-{
-"ID": "ypre_top_etfs_us",
-"U": "https://query1.finance.yahoo.com/v1/finance/screener/predefined/saved?scrIds=top_etfs_us&count=30&formatted=false",
-"B": "",
-"Pass": 0,
-"Max": 800000
-},
-{
-"ID": "yv_earn",
-"U": "https://query1.finance.yahoo.com/v1/finance/visualization?lang=en-US&region=US",
-"B": "{\"sortType\": \"DESC\", \"entityIdType\": \"sp_earnings\", \"sortField\": \"intradaymarketcap\", \"includeFields\": [\"ticker\", \"companyshortname\", \"intradaymarketcap\", \"eventname\", \"startdatetime\", \"startdatetimetype\", \"epsestimate\", \"epsactual\", \"epssurprisepct\"], \"size\": 100, \"offset\": 0, \"query\": {\"operator\": \"and\", \"operands\": [{\"operator\": \"gte\", \"operands\": [\"startdatetime\", \"2027-01-04\"]}, {\"operator\": \"lte\", \"operands\": [\"startdatetime\", \"2027-01-16\"]}, {\"operator\": \"eq\", \"operands\": [\"region\", \"us\"]}]}}",
-"Pass": 1,
-"Max": 4000000
-},
-{
-"ID": "yv_earn_aapl",
-"U": "https://query1.finance.yahoo.com/v1/finance/visualization?lang=en-US&region=US",
-"B": "{\"sortType\": \"DESC\", \"entityIdType\": \"earnings\", \"sortField\": \"startdatetime\", \"includeFields\": [\"startdatetime\", \"timeZoneShortName\", \"epsestimate\", \"epsactual\", \"epssurprisepct\", \"eventtype\"], \"size\": 100, \"offset\": 0, \"query\": {\"operator\": \"and\", \"operands\": [{\"operator\": \"gte\", \"operands\": [\"startdatetime\", \"2020-01-01\"]}, {\"operator\": \"lte\", \"operands\": [\"startdatetime\", \"2027-12-31\"]}, {\"operator\": \"eq\", \"operands\": [\"ticker\", \"AAPL\"]}]}}",
-"Pass": 1,
-"Max": 4000000
-},
-{
-"ID": "yv_ipo",
-"U": "https://query1.finance.yahoo.com/v1/finance/visualization?lang=en-US&region=US",
-"B": "{\"sortType\": \"ASC\", \"entityIdType\": \"ipo_info\", \"sortField\": \"startdatetime\", \"includeFields\": [\"ticker\", \"companyshortname\", \"exchange_short_name\", \"filingdate\", \"startdatetime\", \"amendeddate\", \"pricefrom\", \"priceto\", \"offerprice\", \"currencyname\", \"shares\", \"dealtype\"], \"size\": 100, \"offset\": 0, \"query\": {\"operator\": \"and\", \"operands\": [{\"operator\": \"gte\", \"operands\": [\"startdatetime\", \"2026-12-01\"]}, {\"operator\": \"lte\", \"operands\": [\"startdatetime\", \"2027-02-28\"]}]}}",
-"Pass": 1,
-"Max": 4000000
-},
-{
-"ID": "yv_eco",
-"U": "https://query1.finance.yahoo.com/v1/finance/visualization?lang=en-US&region=US",
-"B": "{\"sortType\": \"ASC\", \"entityIdType\": \"economic_event\", \"sortField\": \"startdatetime\", \"includeFields\": [\"econ_release\", \"country_code\", \"startdatetime\", \"period\", \"after_release_actual\", \"consensus_estimate\", \"prior_release_actual\", \"originally_reported_actual\"], \"size\": 100, \"offset\": 0, \"query\": {\"operator\": \"and\", \"operands\": [{\"operator\": \"gte\", \"operands\": [\"startdatetime\", \"2026-12-28\"]}, {\"operator\": \"lte\", \"operands\": [\"startdatetime\", \"2027-01-09\"]}]}}",
-"Pass": 1,
-"Max": 4000000
-},
-{
-"ID": "yv_split",
-"U": "https://query1.finance.yahoo.com/v1/finance/visualization?lang=en-US&region=US",
-"B": "{\"sortType\": \"ASC\", \"entityIdType\": \"splits\", \"sortField\": \"startdatetime\", \"includeFields\": [\"ticker\", \"companyshortname\", \"startdatetime\", \"optionable\", \"old_share_worth\", \"share_worth\"], \"size\": 100, \"offset\": 0, \"query\": {\"operator\": \"and\", \"operands\": [{\"operator\": \"gte\", \"operands\": [\"startdatetime\", \"2026-12-20\"]}, {\"operator\": \"lte\", \"operands\": [\"startdatetime\", \"2027-01-20\"]}]}}",
-"Pass": 1,
-"Max": 4000000
-},
-{
-"ID": "ysec",
-"U": "https://query1.finance.yahoo.com/v1/finance/sectors/technology?formatted=true&withReturns=true&lang=en-US&region=US",
-"B": "",
-"Pass": 1,
-"Max": 4000000
-},
-{
-"ID": "yind",
-"U": "https://query1.finance.yahoo.com/v1/finance/industries/semiconductors?formatted=true&withReturns=true&lang=en-US&region=US",
-"B": "",
-"Pass": 1,
-"Max": 4000000
-},
-{
-"ID": "yrec",
-"U": "https://query1.finance.yahoo.com/v6/finance/recommendationsbysymbol/AAPL",
-"B": "",
-"Pass": 1,
-"Max": 4000000
-},
-{
-"ID": "yts",
-"U": "https://query1.finance.yahoo.com/ws/fundamentals-timeseries/v1/finance/timeseries/AAPL?symbol=AAPL&type=annualTotalRevenue,annualCostOfRevenue,annualGrossProfit,annualOperatingIncome,annualNetIncome,annualDilutedEPS,annualFreeCashFlow,annualOperatingCashFlow,annualCapitalExpenditure,annualTotalAssets,annualTotalDebt,annualCashAndCashEquivalents,annualStockholdersEquity,quarterlyTotalRevenue,quarterlyNetIncome,trailingTotalRevenue,trailingPeRatio,quarterlyMarketCap,quarterlyPeRatio,quarterlyEnterpriseValue,annualEBITDA,annualOrdinarySharesNumber&period1=493590046&period2=1798700000&merge=false&padTimeSeries=false",
-"B": "",
-"Pass": 0,
-"Max": 4000000
-},
-{
-"ID": "yins3",
-"U": "https://query1.finance.yahoo.com/ws/insights/v3/finance/insights?symbols=AAPL&disableRelatedReports=true&formatted=false&getAllResearchReports=true&reportsCount=4&ssl=true&lang=en-US&region=US",
-"B": "",
-"Pass": 0,
-"Max": 4000000
-},
-{
-"ID": "ytrend",
-"U": "https://query1.finance.yahoo.com/v1/finance/trending/US?count=30",
-"B": "",
-"Pass": 0,
-"Max": 4000000
-},
-{
-"ID": "ycalev",
-"U": "https://query1.finance.yahoo.com/ws/screeners/v1/finance/calendar-events?countPerDay=25&economicEventsHighImportanceOnly=false&economicEventsRegionFilter=&endDate=1799020800000&modules=economicEvents,earnings,ipoEvents,secReports&startDate=1798675200000&tradingCalendar=XNYS&lang=en-US&region=US",
-"B": "",
-"Pass": 1,
-"Max": 4000000
-},
-{
-"ID": "yspark_fut",
-"U": "https://query1.finance.yahoo.com/v7/finance/spark?symbols=ZQF27.CBT%2CZQG27.CBT%2CZQH27.CBT%2CZQJ27.CBT%2CZQK27.CBT%2CZQM27.CBT%2CZQN27.CBT%2CZQQ27.CBT%2CZQU27.CBT%2CZQV27.CBT%2CZQX27.CBT%2CZQZ27.CBT%2CZQF28.CBT%2CZQG28.CBT%2CZQ%3DF%2CSR3H27.CME%2CSR3M27.CME%2CSR3U27.CME%2CSR3Z27.CME%2CSR1F27.CME&range=5d&interval=1d",
-"B": "",
-"Pass": 0,
-"Max": 4000000
-},
-{
-"ID": "yspark_cl",
-"U": "https://query1.finance.yahoo.com/v7/finance/spark?symbols=CLG27.NYM%2CCLH27.NYM%2CCLJ27.NYM%2CCLK27.NYM%2CCLM27.NYM%2CCLN27.NYM%2CCLQ27.NYM%2CCLU27.NYM%2CCLV27.NYM%2CCLX27.NYM%2CCLZ27.NYM%2CCLF28.NYM%2CCLM28.NYM%2CCLZ28.NYM%2CGCG27.CMX%2CGCJ27.CMX%2CSIH27.CMX%2CHGH27.CMX%2CNGG27.NYM%2CNGH27.NYM&range=5d&interval=1d",
-"B": "",
-"Pass": 0,
-"Max": 4000000
-},
-{
-"ID": "yspark_ag",
-"U": "https://query1.finance.yahoo.com/v7/finance/spark?symbols=ZCH27.CBT%2CZWH27.CBT%2CZSF27.CBT%2CKCH27.NYB%2CCCH27.NYB%2CSBH27.NYB%2CCTH27.NYB%2CLEG27.CME%2CHEG27.CME%2CGFF27.CME%2CESH27.CME%2CNQH27.CME%2CZNH27.CBT%2CZBH27.CBT%2C6EH27.CME%2CBZH27.NYM%2CHOG27.NYM%2CRBG27.NYM%2CPLJ27.NYM%2CPAH27.NYM&range=5d&interval=1d",
-"B": "",
-"Pass": 0,
-"Max": 4000000
-},
-{
-"ID": "yspark_vol",
-"U": "https://query1.finance.yahoo.com/v7/finance/spark?symbols=%5EVIX%2C%5EVIX9D%2C%5EVIX3M%2C%5EVIX6M%2C%5EVIX1Y%2C%5ESKEW%2C%5EVVIX%2C%5EMOVE%2C%5EOVX%2C%5EGVZ%2C%5ERVX%2C%5EVXN%2C%5EVXD%2C%5EVXEEM%2C%5EVIX1D%2C%5EV2TX%2C%5EEVZ%2C%5EVXAPL%2C%5ECOR3M%2C%5EDSPX&range=5d&interval=1d",
-"B": "",
-"Pass": 0,
-"Max": 4000000
-},
-{
-"ID": "yspark_idx",
-"U": "https://query1.finance.yahoo.com/v7/finance/spark?symbols=%5EGSPC%2C%5EDJI%2C%5EIXIC%2C%5ERUT%2C%5EGSPTSE%2C%5EBVSP%2C%5EMXX%2C%5ESTOXX50E%2C%5ESTOXX%2C%5EFTSE%2C%5EGDAXI%2C%5EFCHI%2CFTSEMIB.MI%2C%5EIBEX%2C%5ESSMI%2C%5EAEX%2C%5EOMX%2C%5EN225%2C%5EHSI%2C000001.SS&range=5d&interval=1d",
-"B": "",
-"Pass": 0,
-"Max": 4000000
-},
-{
-"ID": "yspark_idx2",
-"U": "https://query1.finance.yahoo.com/v7/finance/spark?symbols=%5EAXJO%2C%5EKS11%2C%5ETWII%2C%5EBSESN%2C%5ENSEI%2C%5ESTI%2C%5EJKSE%2C%5ETA125.TA%2C%5EMERV%2C%5EBFX%2C%5EATX%2CPSI20.LS%2C%5EOSEAX%2C%5EOMXC25%2C%5EOMXH25%2CWIG20.WA%2CXU100.IS%2C%5ENZ50%2C%5EKLSE%2C%5EJ203.JO&range=5d&interval=1d",
-"B": "",
-"Pass": 0,
-"Max": 4000000
-},
-{
-"ID": "yspark_rate",
-"U": "https://query1.finance.yahoo.com/v7/finance/spark?symbols=%5EIRX%2C%5EFVX%2C%5ETNX%2C%5ETYX%2C2YY%3DF%2C5YY%3DF%2C10Y%3DF%2C30Y%3DF%2CDX-Y.NYB%2C%5EBCOM%2C%5ESPGSCI%2C%5EXAU%2C%5EHUI%2C%5ESOX%2C%5ENDX%2C%5ETNX%2CBTC%3DF%2CETH%3DF%2C%5EDJT%2C%5EDJU&range=5d&interval=1d",
-"B": "",
-"Pass": 0,
-"Max": 4000000
-},
-{
-"ID": "yrssidx",
-"U": "https://finance.yahoo.com/news/rssindex",
-"B": "",
-"Pass": 0,
-"Max": 4000000
-},
-{
-"ID": "cb_aapl",
-"U": "https://cdn.cboe.com/api/global/delayed_quotes/options/AAPL.json",
-"B": "",
-"Pass": 0,
-"Max": 9000000
-},
-{
-"ID": "cb_vixq",
-"U": "https://cdn.cboe.com/api/global/delayed_quotes/quotes/_VIX.json",
-"B": "",
-"Pass": 0,
-"Max": 4000000
-},
-{
-"ID": "cb_idx",
-"U": "https://cdn.cboe.com/api/global/delayed_quotes/quotes/all_us_indices.json",
-"B": "",
-"Pass": 0,
-"Max": 4000000
-},
-{
-"ID": "cb_vix3m",
-"U": "https://cdn.cboe.com/api/global/us_indices/daily_prices/VIX3M_History.csv",
-"B": "",
-"Pass": 0,
-"Max": 300000
-},
-{
-"ID": "cb_pc_2026-12-30",
-"U": "https://cdn.cboe.com/data/us/options/market_statistics/daily/2026-12-30_daily_options",
-"B": "",
-"Pass": 0,
-"Max": 4000000
-},
-{
-"ID": "cb_set",
-"U": "https://www-api.cboe.com/us/futures/market_statistics/settlement/csv?dt=2026-12-30",
-"B": "",
-"Pass": 0,
-"Max": 4000000
-},
-{
 "ID": "fred1",
 "U": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DGS10,DGS2,T10Y2Y,BAMLH0A0HYM2&cosd=2026-01-01",
 "B": "",
@@ -294,11 +14,18 @@
 "Max": 4000000
 },
 {
+"ID": "fred5",
+"U": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=CPIAUCSL,UNRATE,GDPNOW,WALCL&cosd=2025-01-01",
+"B": "",
+"Pass": 0,
+"Max": 4000000
+},
+{
 "ID": "fred_s",
 "U": "https://fred.stlouisfed.org/searchresults/?st=copper+price",
 "B": "",
 "Pass": 0,
-"Max": 600000
+"Max": 700000
 },
 {
 "ID": "fred_c",
@@ -308,578 +35,221 @@
 "Max": 500000
 },
 {
-"ID": "tr_csv",
-"U": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2026/all?type=daily_treasury_yield_curve&field_tdr_date_value=2026&page&_format=csv",
+"ID": "fred_w",
+"U": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=WCESTUS1",
 "B": "",
 "Pass": 0,
 "Max": 4000000
 },
 {
-"ID": "tr_real",
-"U": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2026/all?type=daily_treasury_real_yield_curve&field_tdr_date_value=2026&page&_format=csv",
-"B": "",
-"Pass": 0,
-"Max": 4000000
-},
-{
-"ID": "fd_tga",
-"U": "https://api.fiscaldata.treasury.gov/services/api/fiscal_service/v1/accounting/dts/operating_cash_balance?filter=record_date:gte:2026-12-01&sort=-record_date&page%5Bsize%5D=100",
-"B": "",
-"Pass": 0,
-"Max": 4000000
-},
-{
-"ID": "fd_auc",
-"U": "https://api.fiscaldata.treasury.gov/services/api/fiscal_service/v1/accounting/od/auctions_query?filter=auction_date:gte:2026-11-15&sort=-auction_date&page%5Bsize%5D=100",
-"B": "",
-"Pass": 0,
-"Max": 4000000
-},
-{
-"ID": "fd_up",
-"U": "https://api.fiscaldata.treasury.gov/services/api/fiscal_service/v1/accounting/od/upcoming_auctions?page%5Bsize%5D=100&sort=-record_date",
-"B": "",
-"Pass": 0,
-"Max": 4000000
-},
-{
-"ID": "fd_mts",
-"U": "https://api.fiscaldata.treasury.gov/services/api/fiscal_service/v1/accounting/mts/mts_table_1?sort=-record_date&page%5Bsize%5D=60",
-"B": "",
-"Pass": 0,
-"Max": 4000000
-},
-{
-"ID": "td_px",
-"U": "https://treasurydirect.gov/GA-FI/FedInvest/securityPriceDetail",
-"B": "priceDateDay=30&priceDateMonth=12&priceDateYear=2026&fileType=csv&csv=CSV+FORMAT",
-"Pass": 0,
-"Max": 4000000
-},
-{
-"ID": "ny_all",
-"U": "https://markets.newyorkfed.org/api/rates/all/latest.json",
-"B": "",
-"Pass": 0,
-"Max": 4000000
-},
-{
-"ID": "ny_rrp",
-"U": "https://markets.newyorkfed.org/api/rp/reverserepo/propositions/search.json?startDate=2026-12-01",
-"B": "",
-"Pass": 0,
-"Max": 4000000
-},
-{
-"ID": "ny_soma",
-"U": "https://markets.newyorkfed.org/api/soma/summary.json",
+"ID": "fred_k",
+"U": "https://fred.stlouisfed.org/series/PCOPPUSDM",
 "B": "",
 "Pass": 0,
 "Max": 300000
 },
 {
-"ID": "ny_sw",
-"U": "https://markets.newyorkfed.org/api/fxs/all/latest.json",
-"B": "",
+"ID": "dt_rates_EUR",
+"U": "https://pddata.dtcc.com/ppd/api/search/webdisplay",
+"B": "{\"jurisdiction\": \"CFTC\", \"assetClass\": \"RATES\", \"currency\": \"EUR\", \"minNotionalAmount\": \"100000000\", \"maxNotionalAmount\": \"999999999999999\", \"displayType\": \"w\", \"disseminationDateTimeLow\": \"2026-12-30T00:00:00.000Z\", \"disseminationDateTimeHigh\": \"2026-12-30T23:59:59.999Z\", \"productId\": null, \"underlyingAsset\": null, \"upi\": null, \"upiShortName\": null, \"name\": null, \"searchIndicator\": \"post\"}",
 "Pass": 0,
-"Max": 4000000
+"Max": 2500000
 },
 {
-"ID": "fed_fomc",
-"U": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
-"B": "",
+"ID": "dt_rates_USD",
+"U": "https://pddata.dtcc.com/ppd/api/search/webdisplay",
+"B": "{\"jurisdiction\": \"CFTC\", \"assetClass\": \"RATES\", \"currency\": \"USD\", \"minNotionalAmount\": \"500000000\", \"maxNotionalAmount\": \"999999999999999\", \"displayType\": \"w\", \"disseminationDateTimeLow\": \"2026-12-30T00:00:00.000Z\", \"disseminationDateTimeHigh\": \"2026-12-30T23:59:59.999Z\", \"productId\": null, \"underlyingAsset\": null, \"upi\": null, \"upiShortName\": null, \"name\": null, \"searchIndicator\": \"post\"}",
 "Pass": 0,
-"Max": 4000000
+"Max": 2500000
 },
 {
-"ID": "ecb_yc",
-"U": "https://data-api.ecb.europa.eu/service/data/YC/B.U2.EUR.4F.G_N_A.SV_C_YM.SR_3M+SR_1Y+SR_2Y+SR_5Y+SR_10Y+SR_20Y+SR_30Y?lastNObservations=30&format=csvdata",
-"B": "",
+"ID": "dt_foreig_USD",
+"U": "https://pddata.dtcc.com/ppd/api/search/webdisplay",
+"B": "{\"jurisdiction\": \"CFTC\", \"assetClass\": \"FOREIGNEXCHANGE\", \"currency\": \"USD\", \"minNotionalAmount\": \"200000000\", \"maxNotionalAmount\": \"999999999999999\", \"displayType\": \"w\", \"disseminationDateTimeLow\": \"2026-12-30T00:00:00.000Z\", \"disseminationDateTimeHigh\": \"2026-12-30T23:59:59.999Z\", \"productId\": null, \"underlyingAsset\": null, \"upi\": null, \"upiShortName\": null, \"name\": null, \"searchIndicator\": \"post\"}",
 "Pass": 0,
-"Max": 4000000
+"Max": 2500000
 },
 {
-"ID": "ecb_fm",
-"U": "https://data-api.ecb.europa.eu/service/data/FM/B.U2.EUR.4F.KR.DFR+MLFR+MRR_FR.LEV?format=csvdata&lastNObservations=40",
-"B": "",
+"ID": "dt_credit_x",
+"U": "https://pddata.dtcc.com/ppd/api/search/webdisplay",
+"B": "{\"jurisdiction\": \"CFTC\", \"assetClass\": \"CREDITS\", \"currency\": null, \"minNotionalAmount\": \"0\", \"maxNotionalAmount\": \"999999999999999\", \"displayType\": \"w\", \"disseminationDateTimeLow\": \"2026-12-30T00:00:00.000Z\", \"disseminationDateTimeHigh\": \"2026-12-30T23:59:59.999Z\", \"productId\": null, \"underlyingAsset\": null, \"upi\": null, \"upiShortName\": null, \"name\": null, \"searchIndicator\": \"post\"}",
 "Pass": 0,
-"Max": 4000000
+"Max": 2500000
 },
 {
-"ID": "ecb_ltr",
-"U": "https://data-api.ecb.europa.eu/service/data/IRS/M.DE+FR+IT+ES+NL+BE+PT+GR+AT+IE+FI.L.L40.CI.0000.EUR.N.Z?format=csvdata&lastNObservations=3",
-"B": "",
+"ID": "dt_equity_x",
+"U": "https://pddata.dtcc.com/ppd/api/search/webdisplay",
+"B": "{\"jurisdiction\": \"CFTC\", \"assetClass\": \"EQUITY\", \"currency\": null, \"minNotionalAmount\": \"50000000\", \"maxNotionalAmount\": \"999999999999999\", \"displayType\": \"w\", \"disseminationDateTimeLow\": \"2026-12-30T00:00:00.000Z\", \"disseminationDateTimeHigh\": \"2026-12-30T23:59:59.999Z\", \"productId\": null, \"underlyingAsset\": null, \"upi\": null, \"upiShortName\": null, \"name\": null, \"searchIndicator\": \"post\"}",
 "Pass": 0,
-"Max": 4000000
+"Max": 2500000
 },
 {
-"ID": "ecb_hicp",
-"U": "https://data-api.ecb.europa.eu/service/data/ICP/M.U2+DE+FR+IT+ES.N.000000.4.ANR?format=csvdata&lastNObservations=14",
-"B": "",
+"ID": "dt_commod_x",
+"U": "https://pddata.dtcc.com/ppd/api/search/webdisplay",
+"B": "{\"jurisdiction\": \"CFTC\", \"assetClass\": \"COMMODITIES\", \"currency\": null, \"minNotionalAmount\": \"0\", \"maxNotionalAmount\": \"999999999999999\", \"displayType\": \"w\", \"disseminationDateTimeLow\": \"2026-12-30T00:00:00.000Z\", \"disseminationDateTimeHigh\": \"2026-12-30T23:59:59.999Z\", \"productId\": null, \"underlyingAsset\": null, \"upi\": null, \"upiShortName\": null, \"name\": null, \"searchIndicator\": \"post\"}",
 "Pass": 0,
-"Max": 4000000
+"Max": 2500000
 },
 {
-"ID": "ecb_ciss",
-"U": "https://data-api.ecb.europa.eu/service/data/CISS/D.U2.Z0Z.4F.EC.SS_CIN.IDX?format=csvdata&lastNObservations=30",
-"B": "",
-"Pass": 0,
-"Max": 4000000
-},
-{
-"ID": "ecb_mg",
-"U": "https://www.ecb.europa.eu/press/calendars/mgcgc/html/index.en.html",
-"B": "",
-"Pass": 0,
-"Max": 4000000
-},
-{
-"ID": "boe_rate",
-"U": "https://www.bankofengland.co.uk/boeapps/database/_iadb-fromshowcolumns.asp?csv.x=yes&Datefrom=01/Jan/2026&Dateto=now&SeriesCodes=IUDBEDR,IUDMNPY,IUDSNPY,IUDLNPY&CSVF=TN&UsingCodes=Y&VPD=Y&VFD=N",
-"B": "",
-"Pass": 0,
-"Max": 4000000
-},
-{
-"ID": "boe_mpc",
-"U": "https://www.bankofengland.co.uk/monetary-policy/upcoming-mpc-dates",
-"B": "",
-"Pass": 0,
-"Max": 4000000
-},
-{
-"ID": "boj_mpm",
-"U": "https://www.boj.or.jp/en/mopo/mpmsche_minu/index.htm",
-"B": "",
-"Pass": 0,
-"Max": 4000000
-},
-{
-"ID": "mof_jgb",
-"U": "https://www.mof.go.jp/english/policy/jgbs/reference/interest_rate/jgbcme.csv",
-"B": "",
-"Pass": 0,
-"Max": 4000000
-},
-{
-"ID": "buba",
-"U": "https://api.statistiken.bundesbank.de/rest/data/BBSIS/D.I.ZST.ZI.EUR.S1311.B.A604.R10XX.R.A.A._Z._Z.A?format=csv&lang=en&lastNObservations=10",
-"B": "",
-"Pass": 0,
-"Max": 4000000
-},
-{
-"ID": "cnbc_b",
-"U": "https://quote.cnbc.com/quote-html-webservice/restQuote/symbolType/symbol?symbols=US2Y%7CUS10Y%7CUS30Y%7CDE2Y-DE%7CDE10Y-DE%7CGB10Y-GB%7CFR10Y-FR%7CIT10Y-IT%7CES10Y-ES%7CJP10Y-JP%7CCH10Y-CH%7CCA10Y-CA%7CAU10Y-AU%7CNZ10Y-NZ%7CSE10Y-SE%7CNO10Y-NO%7CNL10Y-NL%7CBE10Y-BE%7CPT10Y-PT%7CGR10Y-GR%7CAT10Y-AT%7CIE10Y-IE%7CFI10Y-FI%7CDK10Y-DK%7CPL10Y-PL%7CKR10Y-KR%7CCN10Y-CN%7CIN10Y-IN%7CBR10Y-BR%7CMX10Y-MX%7CZA10Y-ZA%7CTR10Y-TR%7CHU10Y-HU%7CCZ10Y-CZ%7CSG10Y-SG&requestMethod=itv&noform=1&partnerId=2&fund=1&exthrs=1&output=json&events=1",
-"B": "",
-"Pass": 0,
-"Max": 4000000
-},
-{
-"ID": "cnbc_x",
-"U": "https://quote.cnbc.com/quote-html-webservice/restQuote/symbolType/symbol?symbols=.BADI%7C.VIX%7C%40VX.1%7C%40VX.2%7C%40CL.1%7C.MOVE%7C.STOXX%7CDE1Y-DE%7CDE5Y-DE%7CDE30Y-DE%7CJP2Y-JP%7CJP30Y-JP%7CGB2Y-GB%7CGB30Y-GB%7CFR2Y-FR%7CFR30Y-FR%7CIT2Y-IT%7C%40LCO.1%7C%40TTF.1%7CUS1M%7CUS3M%7CUS6M%7CUS1Y%7CUS3Y%7CUS5Y%7CUS7Y%7CUS20Y%7CUS10YTIP&requestMethod=itv&noform=1&partnerId=2&fund=1&exthrs=1&output=json&events=1",
-"B": "",
-"Pass": 0,
-"Max": 4000000
-},
-{
-"ID": "wgbcds",
-"U": "https://www.worldgovernmentbonds.com/sovereign-cds/",
-"B": "",
-"Pass": 0,
-"Max": 600000
-},
-{
-"ID": "bis_pol",
-"U": "https://stats.bis.org/api/v1/data/WS_CBPOL/D.US+XM+GB+JP+CH+CA+AU+NZ+SE+NO+DK+CN+IN+BR+MX+ZA+TR+KR+PL+HU+CZ+ID+TH+IL+CL+CO+PE+PH+MY+RU+SA+HK/all?lastNObservations=1&format=csv",
-"B": "",
-"Pass": 0,
-"Max": 4000000
-},
-{
-"ID": "dbn_s",
-"U": "https://api.db.nomics.world/v22/search?q=inflation%20france&limit=10",
-"B": "",
-"Pass": 0,
-"Max": 4000000
-},
-{
-"ID": "dbn_x",
-"U": "https://api.db.nomics.world/v22/series?series_ids=ECB/FM/D.U2.EUR.4F.KR.DFR.LEV,Eurostat/une_rt_m/M.SA.TOTAL.PC_ACT.T.FR&observations=1",
+"ID": "dtk_cr",
+"U": "https://pddata.dtcc.com/ppd/api/ticker/CFTC/CREDITS",
 "B": "",
 "Pass": 0,
 "Max": 500000
 },
 {
-"ID": "dbn_ism",
-"U": "https://api.db.nomics.world/v22/series/ISM/pmi/pm?observations=1",
+"ID": "dtk_fx",
+"U": "https://pddata.dtcc.com/ppd/api/ticker/CFTC/FOREX",
+"B": "",
+"Pass": 0,
+"Max": 500000
+},
+{
+"ID": "dtk_eq",
+"U": "https://pddata.dtcc.com/ppd/api/ticker/CFTC/EQUITIES",
 "B": "",
 "Pass": 0,
 "Max": 300000
 },
 {
-"ID": "imf_g",
-"U": "https://www.imf.org/external/datamapper/api/v1/NGDP_RPCH",
+"ID": "td_ann",
+"U": "https://www.treasurydirect.gov/TA_WS/securities/announced?format=json&days=25",
 "B": "",
 "Pass": 0,
 "Max": 4000000
 },
 {
-"ID": "imf_i",
-"U": "https://www.imf.org/external/datamapper/api/v1/indicators",
-"B": "",
-"Pass": 0,
-"Max": 4000000
-},
-{
-"ID": "wb_g",
-"U": "https://api.worldbank.org/v2/country/all/indicator/NY.GDP.MKTP.CD?format=json&mrv=1&per_page=300",
-"B": "",
-"Pass": 0,
-"Max": 4000000
-},
-{
-"ID": "oecd_cli",
-"U": "https://sdmx.oecd.org/public/rest/data/OECD.SDD.STES,DSD_STES@DF_CLI/.M.LI...AA...H?startPeriod=2026-06&dimensionAtObservation=AllDimensions&format=csvfilewithlabels",
-"B": "",
-"Pass": 0,
-"Max": 900000
-},
-{
-"ID": "cle",
-"U": "https://www.clevelandfed.org/-/media/files/webcharts/inflationnowcasting/nowcast_month.json",
-"B": "",
-"Pass": 0,
-"Max": 300000
-},
-{
-"ID": "multpl",
-"U": "https://www.multpl.com/shiller-pe/table/by-month",
-"B": "",
-"Pass": 0,
-"Max": 300000
-},
-{
-"ID": "naaim",
-"U": "https://www.naaim.org/programs/naaim-exposure-index/",
-"B": "",
-"Pass": 0,
-"Max": 300000
-},
-{
-"ID": "fxs",
-"U": "https://calendar-api.fxstreet.com/en/api/v1/eventDates/2026-12-28T00:00:00Z/2027-01-03T23:59:59Z",
-"B": "",
-"Pass": 0,
-"Max": 400000
-},
-{
-"ID": "ffnext",
-"U": "https://nfs.faireconomy.media/ff_calendar_nextweek.json",
-"B": "",
-"Pass": 0,
-"Max": 4000000
-},
-{
-"ID": "bls_cal",
-"U": "https://www.bls.gov/schedule/news_release/bls.ics",
-"B": "",
-"Pass": 0,
-"Max": 200000
-},
-{
-"ID": "cot_leg",
-"U": "https://publicreporting.cftc.gov/resource/6dca-aqww.json?$where=report_date_as_yyyy_mm_dd%20%3E%20%272026-12-10T00%3A00%3A00.000%27&$limit=400",
-"B": "",
-"Pass": 0,
-"Max": 2500000
-},
-{
-"ID": "cot_dis",
-"U": "https://publicreporting.cftc.gov/resource/72hh-3qpy.json?$where=report_date_as_yyyy_mm_dd%20%3E%20%272026-12-10T00%3A00%3A00.000%27&$limit=400",
+"ID": "td_auc",
+"U": "https://www.treasurydirect.gov/TA_WS/securities/auctioned?format=json&days=40",
 "B": "",
 "Pass": 0,
 "Max": 3000000
 },
 {
-"ID": "cot_tff",
-"U": "https://publicreporting.cftc.gov/resource/gpe5-46if.json?$where=report_date_as_yyyy_mm_dd%20%3E%20%272026-12-10T00%3A00%3A00.000%27&$limit=400",
+"ID": "td_up",
+"U": "https://www.treasurydirect.gov/TA_WS/securities/upcoming?format=json",
+"B": "",
+"Pass": 0,
+"Max": 4000000
+},
+{
+"ID": "ts_ai",
+"U": "https://query1.finance.yahoo.com/ws/fundamentals-timeseries/v1/finance/timeseries/AAPL?symbol=AAPL&type=annualTotalRevenue,annualOperatingRevenue,annualCostOfRevenue,annualGrossProfit,annualResearchAndDevelopment,annualSellingGeneralAndAdministration,annualOperatingExpense,annualOperatingIncome,annualInterestExpense,annualPretaxIncome,annualTaxProvision,annualNetIncome,annualNetIncomeCommonStockholders,annualDilutedEPS,annualBasicEPS,annualDilutedAverageShares,annualEBITDA,annualEBIT,annualNormalizedEBITDA&period1=493590046&period2=1798700000&merge=false&padTimeSeries=false&lang=en-US&region=US",
+"B": "",
+"Pass": 1,
+"Max": 4000000
+},
+{
+"ID": "ts_ai0",
+"U": "https://query1.finance.yahoo.com/ws/fundamentals-timeseries/v1/finance/timeseries/AAPL?symbol=AAPL&type=annualTotalRevenue,annualOperatingRevenue,annualCostOfRevenue,annualGrossProfit,annualResearchAndDevelopment,annualSellingGeneralAndAdministration,annualOperatingExpense,annualOperatingIncome,annualInterestExpense,annualPretaxIncome,annualTaxProvision,annualNetIncome,annualNetIncomeCommonStockholders,annualDilutedEPS,annualBasicEPS,annualDilutedAverageShares,annualEBITDA,annualEBIT,annualNormalizedEBITDA&period1=493590046&period2=1798700000&merge=false&padTimeSeries=false&lang=en-US&region=US",
+"B": "",
+"Pass": 0,
+"Max": 4000000
+},
+{
+"ID": "ts_qi",
+"U": "https://query1.finance.yahoo.com/ws/fundamentals-timeseries/v1/finance/timeseries/AAPL?symbol=AAPL&type=quarterlyTotalRevenue,quarterlyOperatingRevenue,quarterlyCostOfRevenue,quarterlyGrossProfit,quarterlyResearchAndDevelopment,quarterlySellingGeneralAndAdministration,quarterlyOperatingExpense,quarterlyOperatingIncome,quarterlyInterestExpense,quarterlyPretaxIncome,quarterlyTaxProvision,quarterlyNetIncome,quarterlyNetIncomeCommonStockholders,quarterlyDilutedEPS,quarterlyBasicEPS,quarterlyDilutedAverageShares,quarterlyEBITDA,quarterlyEBIT,quarterlyNormalizedEBITDA&period1=493590046&period2=1798700000&merge=false&padTimeSeries=false&lang=en-US&region=US",
+"B": "",
+"Pass": 1,
+"Max": 4000000
+},
+{
+"ID": "ts_ab",
+"U": "https://query1.finance.yahoo.com/ws/fundamentals-timeseries/v1/finance/timeseries/AAPL?symbol=AAPL&type=annualTotalAssets,annualCurrentAssets,annualCashAndCashEquivalents,annualCashCashEquivalentsAndShortTermInvestments,annualInventory,annualAccountsReceivable,annualNetPPE,annualGoodwill,annualTotalLiabilitiesNetMinorityInterest,annualCurrentLiabilities,annualAccountsPayable,annualLongTermDebt,annualTotalDebt,annualNetDebt,annualStockholdersEquity,annualRetainedEarnings,annualOrdinarySharesNumber,annualWorkingCapital,annualInvestedCapital,annualTangibleBookValue&period1=493590046&period2=1798700000&merge=false&padTimeSeries=false&lang=en-US&region=US",
+"B": "",
+"Pass": 1,
+"Max": 4000000
+},
+{
+"ID": "ts_ac",
+"U": "https://query1.finance.yahoo.com/ws/fundamentals-timeseries/v1/finance/timeseries/AAPL?symbol=AAPL&type=annualOperatingCashFlow,annualCapitalExpenditure,annualFreeCashFlow,annualInvestingCashFlow,annualFinancingCashFlow,annualCashDividendsPaid,annualRepurchaseOfCapitalStock,annualStockBasedCompensation,annualDepreciationAndAmortization,annualChangeInWorkingCapital,annualEndCashPosition&period1=493590046&period2=1798700000&merge=false&padTimeSeries=false&lang=en-US&region=US",
+"B": "",
+"Pass": 1,
+"Max": 4000000
+},
+{
+"ID": "ts_ti",
+"U": "https://query1.finance.yahoo.com/ws/fundamentals-timeseries/v1/finance/timeseries/AAPL?symbol=AAPL&type=trailingTotalRevenue,trailingOperatingRevenue,trailingCostOfRevenue,trailingGrossProfit,trailingResearchAndDevelopment,trailingSellingGeneralAndAdministration,trailingOperatingExpense,trailingOperatingIncome,trailingInterestExpense,trailingPretaxIncome,trailingTaxProvision,trailingNetIncome,trailingNetIncomeCommonStockholders,trailingDilutedEPS,trailingBasicEPS,trailingDilutedAverageShares,trailingEBITDA,trailingEBIT,trailingNormalizedEBITDA&period1=493590046&period2=1798700000&merge=false&padTimeSeries=false&lang=en-US&region=US",
+"B": "",
+"Pass": 1,
+"Max": 4000000
+},
+{
+"ID": "ts_qv",
+"U": "https://query1.finance.yahoo.com/ws/fundamentals-timeseries/v1/finance/timeseries/AAPL?symbol=AAPL&type=quarterlyMarketCap,quarterlyEnterpriseValue,quarterlyPeRatio,quarterlyForwardPeRatio,quarterlyPegRatio,quarterlyPsRatio,quarterlyPbRatio,quarterlyEnterprisesValueRevenueRatio,quarterlyEnterprisesValueEBITDARatio&period1=493590046&period2=1798700000&merge=false&padTimeSeries=false&lang=en-US&region=US",
+"B": "",
+"Pass": 1,
+"Max": 4000000
+},
+{
+"ID": "ts_tv",
+"U": "https://query1.finance.yahoo.com/ws/fundamentals-timeseries/v1/finance/timeseries/AAPL?symbol=AAPL&type=trailingMarketCap,trailingEnterpriseValue,trailingPeRatio,trailingForwardPeRatio,trailingPegRatio,trailingPsRatio,trailingPbRatio,trailingEnterprisesValueRevenueRatio,trailingEnterprisesValueEBITDARatio&period1=493590046&period2=1798700000&merge=false&padTimeSeries=false&lang=en-US&region=US",
+"B": "",
+"Pass": 1,
+"Max": 4000000
+},
+{
+"ID": "ts_mi",
+"U": "https://query1.finance.yahoo.com/ws/fundamentals-timeseries/v1/finance/timeseries/MC.PA?symbol=MC.PA&type=annualTotalRevenue,annualOperatingRevenue,annualCostOfRevenue,annualGrossProfit,annualResearchAndDevelopment,annualSellingGeneralAndAdministration,annualOperatingExpense,annualOperatingIncome,annualInterestExpense,annualPretaxIncome,annualTaxProvision,annualNetIncome,annualNetIncomeCommonStockholders,annualDilutedEPS,annualBasicEPS,annualDilutedAverageShares,annualEBITDA,annualEBIT,annualNormalizedEBITDA&period1=493590046&period2=1798700000&merge=false&padTimeSeries=false&lang=en-US&region=US",
+"B": "",
+"Pass": 1,
+"Max": 4000000
+},
+{
+"ID": "ts_one",
+"U": "https://query1.finance.yahoo.com/ws/fundamentals-timeseries/v1/finance/timeseries/AAPL?symbol=AAPL&type=annualTotalRevenue&period1=493590046&period2=1798700000&merge=false&padTimeSeries=false&lang=en-US&region=US",
+"B": "",
+"Pass": 1,
+"Max": 4000000
+},
+{
+"ID": "dbn_cb",
+"U": "https://api.db.nomics.world/v22/series/BIS/WS_CBPOL?dimensions=%7B%22FREQ%22%3A%5B%22M%22%5D%7D&observations=1&limit=100",
 "B": "",
 "Pass": 0,
 "Max": 2500000
 },
 {
-"ID": "cot_eur",
-"U": "https://publicreporting.cftc.gov/resource/gpe5-46if.json?cftc_contract_market_code=099741&$order=report_date_as_yyyy_mm_dd%20DESC&$limit=200&$select=report_date_as_yyyy_mm_dd,open_interest_all,lev_money_positions_long,lev_money_positions_short,asset_mgr_positions_long,asset_mgr_positions_short,dealer_positions_long_all,dealer_positions_short_all",
-"B": "",
-"Pass": 0,
-"Max": 4000000
-},
-{
-"ID": "dtcc_interest",
-"U": "https://pddata.dtcc.com/ppd/api/search/webdisplay",
-"B": "{\"jurisdiction\": \"CFTC\", \"assetClass\": \"INTEREST\", \"currency\": \"EUR\", \"minNotionalAmount\": \"100000000\", \"maxNotionalAmount\": \"999999999999999\", \"displayType\": \"w\", \"disseminationDateTimeLow\": \"2026-12-30T00:00:00\", \"disseminationDateTimeHigh\": \"2026-12-30T23:59:59\", \"productId\": null, \"underlyingAsset\": null, \"upi\": null, \"upiShortName\": null, \"name\": null, \"searchIndicator\": \"post\"}",
-"Pass": 0,
-"Max": 2500000
-},
-{
-"ID": "dtcc_forex",
-"U": "https://pddata.dtcc.com/ppd/api/search/webdisplay",
-"B": "{\"jurisdiction\": \"CFTC\", \"assetClass\": \"FOREX\", \"currency\": \"USD\", \"minNotionalAmount\": \"100000000\", \"maxNotionalAmount\": \"999999999999999\", \"displayType\": \"w\", \"disseminationDateTimeLow\": \"2026-12-30T00:00:00\", \"disseminationDateTimeHigh\": \"2026-12-30T23:59:59\", \"productId\": null, \"underlyingAsset\": null, \"upi\": null, \"upiShortName\": null, \"name\": null, \"searchIndicator\": \"post\"}",
-"Pass": 0,
-"Max": 2500000
-},
-{
-"ID": "dtcc_credits",
-"U": "https://pddata.dtcc.com/ppd/api/search/webdisplay",
-"B": "{\"jurisdiction\": \"CFTC\", \"assetClass\": \"CREDITS\", \"currency\": null, \"minNotionalAmount\": \"0\", \"maxNotionalAmount\": \"999999999999999\", \"displayType\": \"w\", \"disseminationDateTimeLow\": \"2026-12-30T00:00:00\", \"disseminationDateTimeHigh\": \"2026-12-30T23:59:59\", \"productId\": null, \"underlyingAsset\": null, \"upi\": null, \"upiShortName\": null, \"name\": null, \"searchIndicator\": \"post\"}",
-"Pass": 0,
-"Max": 2500000
-},
-{
-"ID": "dtcc_tick",
-"U": "https://pddata.dtcc.com/ppd/api/ticker/CFTC/RATES",
-"B": "",
-"Pass": 0,
-"Max": 800000
-},
-{
-"ID": "sec_facts",
-"U": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000320193.json",
-"B": "",
-"Pass": 0,
-"Max": 6000000
-},
-{
-"ID": "sec_frame",
-"U": "https://data.sec.gov/api/xbrl/frames/us-gaap/Revenues/USD/CY2025.json",
-"B": "",
-"Pass": 0,
-"Max": 1500000
-},
-{
-"ID": "sec_text",
-"U": "https://efts.sec.gov/LATEST/search-index?q=%22tariff%22&forms=8-K&dateRange=custom&startdt=2026-12-20&enddt=2026-12-31",
-"B": "",
-"Pass": 0,
-"Max": 4000000
-},
-{
-"ID": "sec_cur",
-"U": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcurrent&type=8-K&count=40&output=atom",
-"B": "",
-"Pass": 0,
-"Max": 4000000
-},
-{
-"ID": "sec_13list",
-"U": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcurrent&type=SC%2013D&count=40&output=atom",
-"B": "",
-"Pass": 0,
-"Max": 4000000
-},
-{
-"ID": "oi_aapl",
-"U": "http://openinsider.com/search?q=AAPL",
-"B": "",
-"Pass": 0,
-"Max": 500000
-},
-{
-"ID": "fin_si",
-"U": "https://api.finra.org/data/group/otcMarket/name/consolidatedShortInterest",
-"B": "{\"limit\": 60, \"domainFilters\": [{\"fieldName\": \"symbolCode\", \"values\": [\"AAPL\"]}]}",
-"Pass": 0,
-"Max": 4000000
-},
-{
-"ID": "fin_bond",
-"U": "https://api.finra.org/data/group/fixedIncomeMarket/name/corporateMarketBreadth?limit=30",
-"B": "",
-"Pass": 0,
-"Max": 4000000
-},
-{
-"ID": "fin_ats",
-"U": "https://api.finra.org/data/group/otcMarket/name/weeklySummary",
-"B": "{\"limit\": 60, \"compareFilters\": [{\"compareType\": \"EQUAL\", \"fieldName\": \"issueSymbolIdentifier\", \"fieldValue\": \"AAPL\"}]}",
-"Pass": 0,
-"Max": 4000000
-},
-{
-"ID": "fin_tr",
-"U": "https://api.finra.org/data/group/fixedIncomeMarket/name/treasuryDailyAggregates?limit=30",
-"B": "",
-"Pass": 0,
-"Max": 4000000
-},
-{
-"ID": "ibd",
-"U": "https://iborrowdesk.com/api/ticker/AAPL",
-"B": "",
-"Pass": 0,
-"Max": 300000
-},
-{
-"ID": "cap",
-"U": "https://www.capitoltrades.com/trades?pageSize=96",
+"ID": "dbn_weo",
+"U": "https://api.db.nomics.world/v22/series/IMF/WEO:latest?dimensions=%7B%22weo-subject%22%3A%5B%22NGDP_RPCH%22%5D%2C%22weo-country%22%3A%5B%22USA%22%2C%22FRA%22%2C%22DEU%22%2C%22CHN%22%5D%7D&observations=1&limit=300",
 "B": "",
 "Pass": 0,
 "Max": 900000
 },
 {
-"ID": "house",
-"U": "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2026FD.zip",
+"ID": "dbn_eia",
+"U": "https://api.db.nomics.world/v22/search?q=weekly%20crude%20oil%20ending%20stocks&limit=10",
 "B": "",
 "Pass": 0,
-"Max": 900000
+"Max": 200000
 },
 {
-"ID": "ish",
-"U": "https://www.ishares.com/us/products/239710/ishares-russell-2000-etf/1467271812596.ajax?fileType=csv&fileName=IWM_holdings&dataType=fund",
+"ID": "dbn_prov",
+"U": "https://api.db.nomics.world/v22/providers",
 "B": "",
 "Pass": 0,
-"Max": 800000
+"Max": 400000
 },
 {
-"ID": "usas",
-"U": "https://api.usaspending.gov/api/v2/search/spending_by_award/",
-"B": "{\"filters\": {\"award_type_codes\": [\"A\", \"B\", \"C\", \"D\"], \"recipient_search_text\": [\"LOCKHEED MARTIN\"], \"time_period\": [{\"start_date\": \"2026-10-01\", \"end_date\": \"2026-12-31\"}]}, \"fields\": [\"Award ID\", \"Recipient Name\", \"Award Amount\", \"Description\", \"Awarding Agency\", \"Start Date\"], \"limit\": 20, \"page\": 1, \"sort\": \"Award Amount\", \"order\": \"desc\"}",
+"ID": "imf_sd",
+"U": "https://api.imf.org/external/sdmx/3.0/data/dataflow/IMF.RES/WEO/+/USA+FRA.NGDP_RPCH+PCPIPCH.A?dimensionAtObservation=TIME_PERIOD",
+"B": "",
 "Pass": 0,
-"Max": 4000000
+"Max": 400000
 },
 {
-"ID": "figi",
-"U": "https://api.openfigi.com/v3/mapping",
-"B": "[{\"idType\": \"ID_ISIN\", \"idValue\": \"FR0000121014\"}, {\"idType\": \"TICKER\", \"idValue\": \"AAPL\", \"exchCode\": \"US\"}]",
-"Pass": 0,
-"Max": 4000000
-},
-{
-"ID": "bin_px",
-"U": "https://fapi.binance.com/fapi/v1/premiumIndex",
+"ID": "bis2",
+"U": "https://stats.bis.org/api/v2/data/dataflow/BIS/WS_CBPOL/1.0/M.US+XM+GB+JP+CH?lastNObservations=3&format=csv",
 "B": "",
 "Pass": 0,
 "Max": 4000000
 },
 {
-"ID": "hyper",
-"U": "https://api.hyperliquid.xyz/info",
-"B": "{\"type\":\"metaAndAssetCtxs\"}",
-"Pass": 0,
-"Max": 4000000
-},
-{
-"ID": "okx_f",
-"U": "https://www.okx.com/api/v5/public/funding-rate?instId=BTC-USDT-SWAP",
+"ID": "bis1",
+"U": "https://stats.bis.org/api/v1/data/WS_CBPOL/M.US+XM+GB+JP+CH/all?lastNObservations=3&format=csv",
 "B": "",
 "Pass": 0,
 "Max": 4000000
-},
-{
-"ID": "okx_ls",
-"U": "https://www.okx.com/api/v5/rubik/stat/contracts/long-short-account-ratio?ccy=BTC&period=1D",
-"B": "",
-"Pass": 0,
-"Max": 4000000
-},
-{
-"ID": "der_o",
-"U": "https://www.deribit.com/api/v2/public/get_book_summary_by_currency?currency=BTC&kind=option",
-"B": "",
-"Pass": 0,
-"Max": 2500000
-},
-{
-"ID": "der_f",
-"U": "https://www.deribit.com/api/v2/public/get_book_summary_by_currency?currency=BTC&kind=future",
-"B": "",
-"Pass": 0,
-"Max": 4000000
-},
-{
-"ID": "der_v",
-"U": "https://www.deribit.com/api/v2/public/get_volatility_index_data?currency=BTC&start_timestamp=1796083200000&end_timestamp=1798700000000&resolution=43200",
-"B": "",
-"Pass": 0,
-"Max": 4000000
-},
-{
-"ID": "cg_m",
-"U": "https://api.coingecko.com/api/v3/coins/markets?vs_currency=usd&order=market_cap_desc&per_page=100&page=1&sparkline=false&price_change_percentage=1h%2C24h%2C7d%2C30d",
-"B": "",
-"Pass": 0,
-"Max": 4000000
-},
-{
-"ID": "cg_g",
-"U": "https://api.coingecko.com/api/v3/global",
-"B": "",
-"Pass": 0,
-"Max": 4000000
-},
-{
-"ID": "llama",
-"U": "https://stablecoins.llama.fi/stablecoins?includePrices=true",
-"B": "",
-"Pass": 0,
-"Max": 800000
-},
-{
-"ID": "llama_h",
-"U": "https://stablecoins.llama.fi/stablecoincharts/all",
-"B": "",
-"Pass": 0,
-"Max": 900000
-},
-{
-"ID": "poly_e",
-"U": "https://gamma-api.polymarket.com/events?closed=false&order=volume24hr&ascending=false&limit=60&tag_slug=economy",
-"B": "",
-"Pass": 0,
-"Max": 2500000
-},
-{
-"ID": "poly_s",
-"U": "https://gamma-api.polymarket.com/public-search?q=fed%20rate&limit_per_type=10",
-"B": "",
-"Pass": 0,
-"Max": 900000
-},
-{
-"ID": "poly_f",
-"U": "https://gamma-api.polymarket.com/events?closed=false&order=volume24hr&ascending=false&limit=50&tag_slug=fed-rates",
-"B": "",
-"Pass": 0,
-"Max": 1500000
-},
-{
-"ID": "kal_fed",
-"U": "https://api.elections.kalshi.com/trade-api/v2/events?series_ticker=KXFEDDECISION&with_nested_markets=true&limit=20",
-"B": "",
-"Pass": 0,
-"Max": 900000
-},
-{
-"ID": "kal_s",
-"U": "https://api.elections.kalshi.com/trade-api/v2/series?category=Economics",
-"B": "",
-"Pass": 0,
-"Max": 900000
-},
-{
-"ID": "pw_d",
-"U": "https://services9.arcgis.com/weJ1QsnbMYJlCHdG/arcgis/rest/services/Daily_Chokepoints_Data/FeatureServer/0/query?where=date%20%3E%3D%20TIMESTAMP%20%272026-12-01%2000%3A00%3A00%27&outFields=*&f=json&resultRecordCount=1000&orderByFields=date%20DESC",
-"B": "",
-"Pass": 0,
-"Max": 900000
-},
-{
-"ID": "pw_x",
-"U": "https://services9.arcgis.com/weJ1QsnbMYJlCHdG/arcgis/rest/services/portwatch_disruptions_database/FeatureServer/0/query?where=1%3D1&outFields=*&orderByFields=fromdate%20DESC&returnGeometry=false&resultRecordCount=40&f=json",
-"B": "",
-"Pass": 0,
-"Max": 900000
 },
 {
 "ID": "eia_w",
@@ -889,36 +259,29 @@
 "Max": 4000000
 },
 {
-"ID": "eia_g",
-"U": "https://ir.eia.gov/ngs/wngsr.json",
+"ID": "eia_o",
+"U": "https://ir.eia.gov/wpsr/overview.pdf",
 "B": "",
 "Pass": 0,
-"Max": 4000000
+"Max": 1000
 },
 {
-"ID": "eia_9",
-"U": "https://ir.eia.gov/wpsr/table9.csv",
+"ID": "eia_x",
+"U": "https://ir.eia.gov/wpsr/psw01.xls",
 "B": "",
 "Pass": 0,
-"Max": 4000000
+"Max": 3000
 },
 {
-"ID": "om",
-"U": "https://api.open-meteo.com/v1/forecast?latitude=40.71,41.88,29.76&longitude=-74.0,-87.63,-95.37&daily=temperature_2m_mean,precipitation_sum&past_days=10&forecast_days=14&timezone=UTC",
+"ID": "der_v",
+"U": "https://www.deribit.com/api/v2/public/get_volatility_index_data?currency=BTC&start_timestamp=1796083200000&end_timestamp=1798732000000&resolution=3600",
 "B": "",
 "Pass": 0,
-"Max": 4000000
+"Max": 200000
 },
 {
-"ID": "om_a",
-"U": "https://archive-api.open-meteo.com/v1/archive?latitude=40.71&longitude=-74.0&start_date=2016-12-01&end_date=2016-12-31&daily=temperature_2m_mean&timezone=UTC",
-"B": "",
-"Pass": 0,
-"Max": 4000000
-},
-{
-"ID": "nhc",
-"U": "https://www.nhc.noaa.gov/CurrentStorms.json",
+"ID": "der_hv",
+"U": "https://www.deribit.com/api/v2/public/get_historical_volatility?currency=BTC",
 "B": "",
 "Pass": 0,
 "Max": 4000000
@@ -931,199 +294,325 @@
 "Max": 4000000
 },
 {
-"ID": "ech2",
-"U": "https://api.energy-charts.info/public_power?country=fr&start=2026-12-31&end=2026-12-31",
+"ID": "ech_de",
+"U": "https://api.energy-charts.info/price?bzn=DE-LU&start=2026-12-31&end=2027-01-01",
+"B": "",
+"Pass": 0,
+"Max": 4000000
+},
+{
+"ID": "ofr",
+"U": "https://www.financialresearch.gov/financial-stress-index/data/fsi.csv",
+"B": "",
+"Pass": 0,
+"Max": 100000
+},
+{
+"ID": "cb_spx",
+"U": "https://cdn.cboe.com/api/global/delayed_quotes/options/_SPX.json",
+"B": "",
+"Pass": 0,
+"Max": 200000
+},
+{
+"ID": "cb_spyo",
+"U": "https://cdn.cboe.com/api/global/delayed_quotes/options/SPY.json",
+"B": "",
+"Pass": 0,
+"Max": 200000
+},
+{
+"ID": "cnbc_y",
+"U": "https://quote.cnbc.com/quote-html-webservice/restQuote/symbolType/symbol?symbols=CH2Y-CH%7CCA2Y-CA%7CAU2Y-AU%7CES2Y-ES%7CCN2Y-CN%7CKR2Y-KR%7CIN2Y-IN%7CBR2Y-BR%7CMX2Y-MX%7CSE2Y-SE%7CGB5Y-GB%7CJP5Y-JP%7CFR5Y-FR%7CIT5Y-IT%7CES5Y-ES%7CCA5Y-CA%7CAU5Y-AU%7CCH5Y-CH%7CIT30Y-IT%7CES30Y-ES%7CCA30Y-CA%7CCH30Y-CH%7CAU30Y-AU%7CCN30Y-CN%7CGR2Y-GR%7CPT2Y-PT%7CNL2Y-NL%7CBE2Y-BE%7CJP1Y-JP%7CJP40Y-JP%7CGB1Y-GB%7CDE3M-DE%7CDE6M-DE%7CFR1Y-FR%7CIT1Y-IT%7CUS30YTIP%7CUS5YTIP%7CTW10Y-TW%7CTH10Y-TH%7CID10Y-ID%7CMY10Y-MY%7CPH10Y-PH%7CVN10Y-VN%7CIL10Y-IL%7CCL10Y-CL%7CCO10Y-CO%7CPE10Y-PE%7CRO10Y-RO%7CHK10Y-HK%7CNO10Y%7CDK10Y%7CPL10Y%7CCZ10Y&requestMethod=itv&noform=1&partnerId=2&fund=1&exthrs=1&output=json&events=1",
+"B": "",
+"Pass": 0,
+"Max": 4000000
+},
+{
+"ID": "ysp_m",
+"U": "https://query1.finance.yahoo.com/v7/finance/spark?symbols=TTF%3DF%2CMTF%3DF%2CALI%3DF%2CHRC%3DF%2CUX%3DF%2CLBR%3DF%2CJKM%3DF%2CGWM%3DF%2CZR%3DF%2CZO%3DF%2CKE%3DF%2CDC%3DF%2CGDK%3DF%2CCB%3DF%2COJ%3DF%2CLTH%3DF%2CTIO%3DF%2CBZ%3DF%2CZL%3DF%2CZM%3DF&range=5d&interval=1d",
+"B": "",
+"Pass": 0,
+"Max": 4000000
+},
+{
+"ID": "ysp_n",
+"U": "https://query1.finance.yahoo.com/v7/finance/spark?symbols=ES%3DF%2CNQ%3DF%2CYM%3DF%2CRTY%3DF%2CNKD%3DF%2CZN%3DF%2CZB%3DF%2CZF%3DF%2CZT%3DF%2CUB%3DF%2C6E%3DF%2C6J%3DF%2C6B%3DF%2CSI%3DF%2CPL%3DF%2CPA%3DF%2CHG%3DF%2CRB%3DF%2CHO%3DF%2CTIO1%21&range=5d&interval=1d",
+"B": "",
+"Pass": 0,
+"Max": 4000000
+},
+{
+"ID": "ysp_e",
+"U": "https://query1.finance.yahoo.com/v7/finance/spark?symbols=XLK%2CXLF%2CXLE%2CXLV%2CXLI%2CXLY%2CXLP%2CXLU%2CXLB%2CXLRE%2CXLC%2CIWM%2CEFA%2CEEM%2CTLT%2CHYG%2CLQD%2CGLD%2CDBC%2CVNQ&range=5d&interval=1d",
+"B": "",
+"Pass": 0,
+"Max": 4000000
+},
+{
+"ID": "fcal",
+"U": "https://www.federalreserve.gov/json/calendar.json",
+"B": "",
+"Pass": 0,
+"Max": 900000
+},
+{
+"ID": "rba",
+"U": "https://www.rba.gov.au/schedules-events/board-meeting-schedules.html",
 "B": "",
 "Pass": 0,
 "Max": 300000
 },
 {
-"ID": "agsi",
-"U": "https://agsi.gie.eu/api?type=eu&size=5",
+"ID": "boc",
+"U": "https://www.bankofcanada.ca/core-functions/monetary-policy/key-interest-rate/",
 "B": "",
+"Pass": 0,
+"Max": 400000
+},
+{
+"ID": "snb",
+"U": "https://www.snb.ch/en/services-events/digital-services/event-schedule",
+"B": "",
+"Pass": 0,
+"Max": 400000
+},
+{
+"ID": "rbnz",
+"U": "https://www.rbnz.govt.nz/monetary-policy/monetary-policy-decisions",
+"B": "",
+"Pass": 0,
+"Max": 300000
+},
+{
+"ID": "halts",
+"U": "https://www.nasdaqtrader.com/rss.aspx?feed=tradehalts",
+"B": "",
+"Pass": 0,
+"Max": 300000
+},
+{
+"ID": "hyp_dex",
+"U": "https://api.hyperliquid.xyz/info",
+"B": "{\"type\":\"perpDexs\"}",
+"Pass": 0,
+"Max": 300000
+},
+{
+"ID": "hyp_xyz",
+"U": "https://api.hyperliquid.xyz/info",
+"B": "{\"type\":\"metaAndAssetCtxs\",\"dex\":\"xyz\"}",
 "Pass": 0,
 "Max": 4000000
 },
 {
-"ID": "ff5",
-"U": "https://mba.tuck.dartmouth.edu/pages/faculty/ken.french/ftp/F-F_Research_Data_5_Factors_2x3_daily_CSV.zip",
+"ID": "kal_s",
+"U": "https://api.elections.kalshi.com/trade-api/v2/series?category=Economics",
 "B": "",
 "Pass": 0,
-"Max": 4000000
+"Max": 2000000
 },
 {
-"ID": "n_cnbcm",
-"U": "https://www.cnbc.com/id/20409666/device/rss/rss.html",
+"ID": "kal_cpi",
+"U": "https://api.elections.kalshi.com/trade-api/v2/events?series_ticker=KXCPIYOY&with_nested_markets=true&limit=4&status=open",
 "B": "",
 "Pass": 0,
-"Max": 250000
+"Max": 400000
 },
 {
-"ID": "n_mwp",
-"U": "https://feeds.content.dowjones.io/public/rss/mw_marketpulse",
+"ID": "oe_cpi",
+"U": "https://sdmx.oecd.org/public/rest/data/OECD.SDD.TPS,DSD_PRICES@DF_PRICES_ALL,1.0/.M.N.CPI.PA._T.N.GY?startPeriod=2026-08&dimensionAtObservation=AllDimensions&format=csvfile",
 "B": "",
 "Pass": 0,
-"Max": 250000
+"Max": 600000
 },
 {
-"ID": "n_wsj",
-"U": "https://feeds.content.dowjones.io/public/rss/RSSMarketsMain",
+"ID": "oe_un",
+"U": "https://sdmx.oecd.org/public/rest/data/OECD.SDD.TPS,DSD_LFS@DF_IALFS_UNE_M,1.0/..._Z.Y._T.Y_GE15..M?startPeriod=2026-08&dimensionAtObservation=AllDimensions&format=csvfile",
 "B": "",
 "Pass": 0,
-"Max": 250000
+"Max": 600000
 },
 {
-"ID": "n_bbc",
-"U": "https://feeds.bbci.co.uk/news/business/rss.xml",
+"ID": "ecb_h2",
+"U": "https://data-api.ecb.europa.eu/service/data/HICP/M.U2.N.000000.4D0.ANR?format=csvdata&lastNObservations=3",
 "B": "",
 "Pass": 0,
-"Max": 250000
+"Max": 100000
 },
 {
-"ID": "n_grd",
-"U": "https://www.theguardian.com/uk/business/rss",
+"ID": "n_blm",
+"U": "https://feeds.bloomberg.com/markets/news.rss",
 "B": "",
 "Pass": 0,
-"Max": 250000
+"Max": 200000
 },
 {
-"ID": "n_nyt",
-"U": "https://rss.nytimes.com/services/xml/rss/nyt/Economy.xml",
+"ID": "n_ble",
+"U": "https://feeds.bloomberg.com/economics/news.rss",
 "B": "",
 "Pass": 0,
-"Max": 250000
+"Max": 200000
 },
 {
-"ID": "n_echos",
-"U": "https://services.lesechos.fr/rss/les-echos-finance-marches.xml",
+"ID": "n_blt",
+"U": "https://feeds.bloomberg.com/technology/news.rss",
 "B": "",
 "Pass": 0,
-"Max": 250000
+"Max": 200000
 },
 {
-"ID": "n_bfm",
-"U": "https://www.bfmtv.com/rss/economie/",
+"ID": "n_dec",
+"U": "https://decrypt.co/feed",
 "B": "",
 "Pass": 0,
-"Max": 250000
+"Max": 200000
 },
 {
-"ID": "n_lemonde",
-"U": "https://www.lemonde.fr/economie/rss_full.xml",
+"ID": "n_fig",
+"U": "https://www.lefigaro.fr/rss/figaro_economie.xml",
 "B": "",
 "Pass": 0,
-"Max": 250000
+"Max": 200000
 },
 {
-"ID": "n_fed",
-"U": "https://www.federalreserve.gov/feeds/press_all.xml",
+"ID": "n_tri",
+"U": "https://www.latribune.fr/feed.xml",
 "B": "",
 "Pass": 0,
-"Max": 250000
+"Max": 200000
 },
 {
-"ID": "n_feds",
-"U": "https://www.federalreserve.gov/feeds/speeches.xml",
+"ID": "n_bou",
+"U": "https://www.boursorama.com/rss/actualites/economie",
 "B": "",
 "Pass": 0,
-"Max": 250000
+"Max": 200000
 },
 {
-"ID": "n_ecb",
-"U": "https://www.ecb.europa.eu/rss/press.html",
+"ID": "n_zon",
+"U": "https://www.zonebourse.com/rss/FeedNews.php",
 "B": "",
 "Pass": 0,
-"Max": 250000
+"Max": 200000
 },
 {
-"ID": "n_boe",
-"U": "https://www.bankofengland.co.uk/rss/news",
+"ID": "n_eco",
+"U": "https://www.economist.com/finance-and-economics/rss.xml",
 "B": "",
 "Pass": 0,
-"Max": 250000
+"Max": 200000
 },
 {
-"ID": "n_boj",
-"U": "https://www.boj.or.jp/en/rss/whatsnew.xml",
+"ID": "n_fxn",
+"U": "https://www.fxstreet.com/rss/news",
 "B": "",
 "Pass": 0,
-"Max": 250000
+"Max": 200000
 },
 {
-"ID": "n_bis",
-"U": "https://www.bis.org/doclist/cbspeeches.rss",
+"ID": "n_mwr",
+"U": "https://feeds.content.dowjones.io/public/rss/mw_realtimeheadlines",
 "B": "",
 "Pass": 0,
-"Max": 250000
+"Max": 200000
 },
 {
-"ID": "n_bls",
-"U": "https://www.bls.gov/feed/bls_latest.rss",
+"ID": "n_secp",
+"U": "https://www.sec.gov/news/pressreleases.rss",
 "B": "",
 "Pass": 0,
-"Max": 250000
+"Max": 200000
 },
 {
-"ID": "n_bea",
-"U": "https://apps.bea.gov/rss/rss.xml",
+"ID": "n_wh",
+"U": "https://www.whitehouse.gov/presidential-actions/feed/",
 "B": "",
 "Pass": 0,
-"Max": 250000
+"Max": 200000
 },
 {
-"ID": "n_eia",
-"U": "https://www.eia.gov/rss/press_rss.xml",
+"ID": "n_cnf",
+"U": "https://www.cnbc.com/id/10000664/device/rss/rss.html",
 "B": "",
 "Pass": 0,
-"Max": 250000
+"Max": 200000
 },
 {
-"ID": "n_desk",
-"U": "https://www.coindesk.com/arc/outboundfeeds/rss/",
+"ID": "n_cne",
+"U": "https://www.cnbc.com/id/20910258/device/rss/rss.html",
 "B": "",
 "Pass": 0,
-"Max": 250000
+"Max": 200000
 },
 {
-"ID": "n_ct",
-"U": "https://cointelegraph.com/rss",
+"ID": "n_cnr",
+"U": "https://www.cnbc.com/id/15839135/device/rss/rss.html",
 "B": "",
 "Pass": 0,
-"Max": 250000
+"Max": 200000
 },
 {
-"ID": "n_gnw",
-"U": "https://www.globenewswire.com/RssFeed/orgclass/1/feedTitle/GlobeNewswire%20-%20News%20about%20Public%20Companies",
+"ID": "n_rig",
+"U": "https://www.rigzone.com/news/rss/rigzone_latest.aspx",
 "B": "",
 "Pass": 0,
-"Max": 250000
+"Max": 200000
 },
 {
-"ID": "n_prn",
-"U": "https://www.prnewswire.com/rss/news-releases-list.rss",
+"ID": "n_act",
+"U": "https://www.actionforex.com/feed/",
 "B": "",
 "Pass": 0,
-"Max": 250000
+"Max": 200000
 },
 {
-"ID": "n_nikkei",
-"U": "https://asia.nikkei.com/rss/feed/nar",
+"ID": "n_imf",
+"U": "https://www.imf.org/en/News/RSS?Language=ENG",
 "B": "",
 "Pass": 0,
-"Max": 250000
+"Max": 200000
 },
 {
-"ID": "n_scmp",
-"U": "https://www.scmp.com/rss/92/feed",
+"ID": "n_prf",
+"U": "https://www.prnewswire.com/rss/financial-services-latest-news/financial-services-latest-news-list.rss",
 "B": "",
 "Pass": 0,
-"Max": 250000
+"Max": 200000
 },
 {
-"ID": "n_goog",
-"U": "https://news.google.com/rss/headlines/section/topic/BUSINESS?hl=en-US&gl=US&ceid=US:en",
+"ID": "n_eia2",
+"U": "https://www.eia.gov/rss/todayinenergy.xml",
 "B": "",
 "Pass": 0,
-"Max": 250000
+"Max": 200000
+},
+{
+"ID": "n_dw",
+"U": "https://rss.dw.com/rdf/rss-en-bus",
+"B": "",
+"Pass": 0,
+"Max": 200000
+},
+{
+"ID": "n_alj",
+"U": "https://www.aljazeera.com/xml/rss/all.xml",
+"B": "",
+"Pass": 0,
+"Max": 200000
+},
+{
+"ID": "n_bbw",
+"U": "https://feeds.bbci.co.uk/news/world/rss.xml",
+"B": "",
+"Pass": 0,
+"Max": 200000
+},
+{
+"ID": "n_fdm",
+"U": "https://www.federalreserve.gov/feeds/press_monetary.xml",
+"B": "",
+"Pass": 0,
+"Max": 200000
 }
 ]
