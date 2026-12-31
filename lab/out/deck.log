@@ -1,97 +1,25 @@
-go version go1.26.12 linux/amd64
-fc.yahoo.com 404 4585 <nil>
-  cookie A3 94
-getcrumb query1 200 11 <nil>
-pass: true
-td_ann                 200     63ms    196593    12154 9086e04116effb91e9a8c22c75a19a21b15e0fba application/json cors="" <nil>
-ts_ai                  200     77ms     16979     1929 a465c2c8d9539f5e5ae40f5fc9af4ecab863fc97 application/json;charset=utf-8 cors="" <nil>
-fcal                   200     59ms    571914    78120 546fe51ae6a1335d9fab7e2b606ce12131183b10 application/json cors="" <nil>
-n_blm                  200     92ms     15087     4564 9eb0d4320ca680938d961c92742762cb372f17b8 text/xml; charset=utf-8 cors="localhost" <nil>
-eia_w                  403    145ms     12194     3215 f8c3dfad36093e893a623bb84781f5078a5a642d text/html cors="" <nil> said "<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n    <meta charset=\"UTF-8\">\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">\n    <title>Energy Information Administration - Access Rest"
-imf_sd                 200    222ms      7979     2288 aea856b032843867cd2d892a701fc78ce752ff86 application/json cors="" <nil>
-ofr                    200    115ms    520348    33119 e1c2d7f708bbb47c4439daef6761158cf11eb162 text/csv cors="" <nil>
-bis2                   503    313ms      2503      949 5bc17ab07737debf7ed5f35901d57e7a064e64fd text/html cors="" <nil> said "<html>\r\n  <head>\r\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\r\n\r\n    <style type=\"text/css\">\r\n      body {\r\n        font-family: \"Helvetica Neue\", Helvetica, Arial, sans-s"
-cnbc_y                 200     85ms     33357     4771 cb843458cedfddfe19e9b0685e4e62d1a07b7c02 application/json cors="*" <nil>
-n_bbw                  200    421ms     25365     5604 ebbf92181a6ed9ca509847bb67886cc9528d78d1 text/xml; charset=utf-8 cors="" <nil>
-boc                    403    195ms       450      296 e0aa5260e4b00698f84e87f6e842d186c6870402 text/html cors="" <nil> said "<HTML><HEAD>\n<TITLE>Access Denied</TITLE>\n</HEAD><BODY>\n<H1>Access Denied</H1>\n \nYou don't have permission to access \"http&#58;&#47;&#47;www&#46;bankofcanada&#46;ca&#47;core&#45;functions&#47;monetary"
-halts                  200     44ms     78805     3835 115f7d2f25abcf16a653db6d9b3daf38c44efc90 text/xml cors="" <nil>
-rbnz                   403    218ms     30995    21710 11ea55421fb407eb48514b681d30e5d320b99a0a text/html; charset=UTF-8 cors="" <nil> said "<!DOCTYPE html>\r\n<html lang=\"en\">\r\n<head>\r\n<title>Website unavailable - Reserve Bank of New Zealand - Te Pūtea Matua</title>\r\n<meta charset=\"utf-8\">\r\n<meta name=\"viewport\" content=\"width=device-width,"
-rba                    200    680ms     25115     5590 d95c0865f3007d83181d5c7c466737e19f1069b5 text/html; charset=UTF-8 cors="" <nil>
-n_dec                  200     47ms     36985     7196 e250025fbda07520f2bd49fa0f6f26506f4742b0 application/xml cors="" <nil>
-der_v                  200    660ms     29348     8449 a91b05127b185292ab67e7a1f7f3174f7775b4b9 application/json cors="*" <nil>
-hyp_dex                200    171ms     25455     5123 0c72d3f71e8af164443441c97b1e03463cef34eb application/json cors="*" <nil>
-oe_cpi                 200    842ms      5385      700 c7da465409a7ce831ab284332f6a3e8d25c98c75 application/vnd.sdmx.data+csv; charset=utf-8 cors="" <nil>
-n_tri                  200    162ms     23907     7310 5b430efeb14c989207e3c083a28ef0368d83a523 text/xml; charset=utf-8 cors="" <nil>
-n_zon                  403     70ms       396      266 29fb718cc0cf410dd2a00a9fd18fd607cf79f646 text/html cors="" <nil> said "<HTML><HEAD>\n<TITLE>Access Denied</TITLE>\n</HEAD><BODY>\n<H1>Access Denied</H1>\n \nYou don't have permission to access \"http&#58;&#47;&#47;www&#46;zonebourse&#46;com&#47;rss&#47;FeedNews&#46;php\" on thi"
-n_mwr                  200     29ms      5141     1630 7971b35183b4c7c3ad8eb7d4f9a7f6df42da557a application/xml; charset=utf-8 cors="" <nil>
-n_fig                  200    218ms     33214     7734 9bba8cba2b01b92d8d5c3bb5f7c11d255b47d646 application/xml cors="" <nil>
-n_fxn                  403     53ms      5131     2879 68daf3e7478b8329babfdb17beeadbfee067870b text/html; charset=UTF-8 cors="" <nil> said "<!DOCTYPE html><html lang=\"en-US\"><head><title>Just a moment...</title><meta http-equiv=\"Content-Type\" content=\"text/html; charset=UTF-8\"><meta http-equiv=\"X-UA-Compatible\" content=\"IE=Edge\"><meta nam"
-n_secp                 200     40ms     18386     5434 8a2be0dc9f54ff822785429e9c7551daf39a300c application/rss+xml; charset=utf-8 cors="" <nil>
-n_eco                  200     83ms    150821    34545 c108c954395e3070d37ff720cc569476751bffb6 text/xml cors="" <nil>
-n_wh                   200     38ms    539643    30508 ab89bd5bacc21e3c00a73ab5e8c533a6493a6a2e application/rss+xml; charset=UTF-8 cors="" <nil>
-n_imf                  403     30ms       387      261 264b4553360a468fa2a2ed0336ee336e8ab6cb97 text/html cors="" <nil> said "<HTML><HEAD>\n<TITLE>Access Denied</TITLE>\n</HEAD><BODY>\n<H1>Access Denied</H1>\n \nYou don't have permission to access \"http&#58;&#47;&#47;www&#46;imf&#46;org&#47;en&#47;News&#47;RSS&#63;\" on this serve"
-n_rig                  200     59ms      9453     3251 43645981377739ea6eb5490b1b0b28e1ebe9e7c9 text/xml; charset=utf-8 cors="" <nil>
-n_cnf                  200     92ms     20696     5214 497326094afe05aab6999ec5a36814ad8aaf0a5b application/xml cors="*" <nil>
-n_prf                  200     40ms     39972     3161 a456141afff17c6ae511175bc45a660e84933b7d application/xml cors="" <nil>
-n_eia2                 403     99ms       394      266 4d2caacd368b0db03f4cc4c90b265252f9dc8dca text/html cors="" <nil> said "<HTML><HEAD>\n<TITLE>Access Denied</TITLE>\n</HEAD><BODY>\n<H1>Access Denied</H1>\n \nYou don't have permission to access \"http&#58;&#47;&#47;www&#46;eia&#46;gov&#47;rss&#47;todayinenergy&#46;xml\" on this "
-cb_spx                 200    849ms  13982787    23182 aae523855300b17953aad583d4262e4a0ace519a application/json cors="" <nil>
-snb                    200    695ms    184755    19868 66815ae59c4b8ec2d39c79da5cc018daad23dcdc text/html;charset=UTF-8 cors="" <nil>
-td_auc                 200     44ms    351011    20543 bf5a4477839ca1037ec1dee5369b062f1a8ba962 application/json cors="" <nil>
-n_fdm                  200     20ms      9695      953 f18f923fcae69e1203339896c2d196cedaf6d954 text/xml cors="" <nil>
-ts_ai0                 200     61ms     16979     1929 a465c2c8d9539f5e5ae40f5fc9af4ecab863fc97 application/json;charset=utf-8 cors="" <nil>
-n_alj                  200    168ms     17142     4018 a135a8b58552aa6b77f9f14a8fda9763a80907ec application/rss+xml; charset=UTF-8 cors="" <nil>
-n_ble                  200     33ms      8011     2600 6ce7e7868a06ec14a089b4687177501cabda5708 text/xml; charset=utf-8 cors="localhost" <nil>
-kal_s                  200    124ms   1106492    72787 a8ecc53a8bb80269e2442f83d7cc8e570d383742 application/json cors="" <nil>
-eia_o                  200     52ms    240333      573 4d3f527e9f797f316502aa1881589e828f098f8e application/pdf cors="" <nil>
-der_hv                 200     83ms     13181     4531 2ebb62f5bcefbd423570bf2bd682706829db9588 application/json cors="*" <nil>
-n_cne                  200     18ms     20426     5034 ea32e163f74ced604597ccb57a8ef6b8fd0cbe18 application/xml cors="*" <nil>
-n_dw                   200    379ms     18805     4363 a55eb5680ca74906b880af83d203ca8b111135cf text/xml; charset=UTF-8 cors="*" <nil>
-dbn_cb                 200   1402ms    744754    71326 9b0deb200e5df74eb824601cf40a33d6fcc2cce9 application/json cors="*" <nil>
-n_act                  200    573ms     35739     6629 a76a60d6a80c0d5a176e733a4a2cdc3ff015a676 application/rss+xml; charset=UTF-8 cors="" <nil>
-td_up                  200     21ms     74831     2373 ffbd0872c98aa1b51df40d2ac78ab13989df64e7 application/json cors="" <nil>
-bis1                   503    365ms      2503      949 5bc17ab07737debf7ed5f35901d57e7a064e64fd text/html cors="" <nil> said "<html>\r\n  <head>\r\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\r\n\r\n    <style type=\"text/css\">\r\n      body {\r\n        font-family: \"Helvetica Neue\", Helvetica, Arial, sans-s"
-n_blt                  200     34ms     15739     5163 840ae5b406f823f6f73d77dec5d6798b17fbc2c1 text/xml; charset=utf-8 cors="localhost" <nil>
-ts_qi                  200     60ms     12937     1523 dae6e4df20554992608e832e55de44481250c59c application/json;charset=utf-8 cors="" <nil>
-kal_cpi                200     24ms    121187     6025 c0808baac473f8f1a51d9b43e264973d7b938a0a application/json cors="" <nil>
-eia_x                  403     18ms     12194     1012 49c952c902b16b0566b888a0da69350e7c001ae0 text/html cors="" <nil> said "<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n    <meta charset=\"UTF-8\">\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">\n    <title>Energy Information Administration - Access Rest"
-hyp_xyz                200    452ms     77138    12584 e92cf48c543733aa8c0350132196cf50afef3295 application/json cors="*" <nil>
-n_bou                  404   1020ms    705151    31718 f46fb965fc8c5038518f329b9b347ebf5029c9a5 application/rss+xml cors="" <nil> said " <!DOCTYPE html><!--[if lt IE 7]><html lang=\"fr\" class=\"no-js ie lt-ie10 lt-ie9 lt-ie8 lt-ie7\"><![endif]--><!--[if IE 7]><html lang=\"fr\" class=\"no-js ie lt-ie10 lt-ie9 lt-ie8\"><![endif]--><!--[if IE 8"
-cb_spyo                200    393ms   6445508     8624 43787f8785b69b376edaa654e58a085cf9a3b7a0 application/json cors="" <nil>
-n_cnr                  200    249ms     19802     4543 07807caac1dc77ec394370d5d8090c01f358f5ea application/xml cors="*" <nil>
-ts_ab                  200     55ms     12852     1575 c59abc2b22f167bb7939a6e92d749227cc4c7e46 application/json;charset=utf-8 cors="" <nil>
-dbn_weo                200    332ms     14625     4425 49bf824e268f7d26a3a10c5a924a51716e7cdf2e application/json cors="*" <nil>
-dt_rates_EUR           200   2233ms   5381197    49121 44040c35946d0ae01ee57313a0c7776a30ceed43 application/json cors="" <nil>
-ts_ac                  200     61ms      7488     1026 9698fec8f3ec83815eb76ec85b5a6e34878777f3 application/json;charset=utf-8 cors="" <nil>
-ts_ti                  200     60ms      5497      850 bf28ce422ed2353664d801bde21604ce69223200 application/json;charset=utf-8 cors="" <nil>
-dbn_eia                200    356ms       583      401 9742adcf873e247e1a11ada008d50cfe622046c6 application/json cors="*" <nil>
-ts_qv                  200     52ms      3925      684 3a7fc2713d2efb0a0adcf8fe692f166649a2e20b application/json;charset=utf-8 cors="" <nil>
-dbn_prov               200     87ms     22476     6298 42bcac53469204c22ce96b75ad02b76d9633b396 application/json cors="*" <nil>
-ts_tv                  200     54ms      3336      629 3339a88ec9dc35bb2893a14ebdba65c3b99a464e application/json;charset=utf-8 cors="" <nil>
-ts_mi                  200    127ms     16002     1811 ae030a9f8d49e07d4c5e3f1036d7c4d9db4617d9 application/json;charset=utf-8 cors="" <nil>
-ecb_h2                 200   4257ms      1503      519 70796ebe12b1bceed3bb566be91d98626fd3d108 text/csv cors="" <nil>
-dt_rates_USD           200   1684ms    892542    21032 fc62d1be97a5f8ed93450e529987a26ce2283809 application/json cors="" <nil>
-ts_one                 200     56ms        99      112 31848bd7f2d96d78831bba6ddfbcb085fa4099c8 application/json;charset=utf-8 cors="" <nil>
-oe_un                  200    772ms     13760     1042 2374c18fc5be4ebaf9bce14b0c8941cfc64b7c78 application/vnd.sdmx.data+csv; charset=utf-8 cors="" <nil>
-ysp_m                  200     59ms     18227     2018 7f664fc9ec376e4d0f6267460c776bec3c04e9a5 application/json;charset=utf-8 cors="" <nil>
-ysp_n                  200     63ms     19236     1965 1b3af93b04793d3c018bce6285368bb2570fd9a4 application/json;charset=utf-8 cors="" <nil>
-ysp_e                  200    119ms     25416     2857 953fa7cd46ea320c3eaf90add4c065022a2d4f43 application/json;charset=utf-8 cors="" <nil>
-dt_foreig_USD          200   1197ms     33811     2083 db939c57ac6d9570083321e2a9c1574abe6c4e82 application/json cors="" <nil>
-dt_credit_x            200   1769ms   2981281    47055 5a3c4fcf110d90bea77d608d13fd6719c92634d2 application/json cors="" <nil>
-dt_equity_x            200   3631ms  37537449    55553 025d08e8b353bc88b76720e5871b69a0ac0eaf34 application/json cors="" <nil>
-dt_commod_x            200   5039ms  30399440    50878 e274cbde687567564aef0b77c9973538a19a3a3c application/json cors="" <nil>
-dtk_cr                 200     68ms    386427     8065 6e27d6ec6beaa8144666d4ba3829d0e3f2888508 application/json cors="" <nil>
-dtk_fx                 200     77ms       117      123 e0b2ba33a64962dfb35d8242ebfb194b261edb67 application/json cors="" <nil>
-dtk_eq                 200     40ms       117      123 e0b2ba33a64962dfb35d8242ebfb194b261edb67 application/json cors="" <nil>
-ech                    504  31768ms        92      109 437e841f9374c52ee3d2a30ed5a8c80e86600ffe text/html cors="" <nil> said "<html><body><h1>504 Gateway Time-out</h1>\nThe server didn't respond in time.\n</body></html>\n"
-fred1                  0  60027ms         0       23 da39a3ee5e6b4b0d3255bfef95601890afd80709  cors="" Get "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DGS10,DGS2,T10Y2Y,BAMLH0A0HYM2&cosd=2026-01-01": context deadline exceeded (Client.Timeout exceeded while awaiting headers) said ""
-ech_de                 504  30101ms        92      109 437e841f9374c52ee3d2a30ed5a8c80e86600ffe text/html cors="" <nil> said "<html><body><h1>504 Gateway Time-out</h1>\nThe server didn't respond in time.\n</body></html>\n"
-fred4                  0  60011ms         0       23 da39a3ee5e6b4b0d3255bfef95601890afd80709  cors="" Get "https://fred.stlouisfed.org/graph/fredgraph.csv?id=BAMLC0A0CM,BAMLH0A0HYM2EY,BAMLC0A4CBBB,BAMLHE00EHYIOAS,BAMLEMCBPIOAS&cosd=2026-06-01": context deadline exceeded (Client.Timeout exceeded while awaiting headers) said ""
-fred5                  0  60000ms         0       23 da39a3ee5e6b4b0d3255bfef95601890afd80709  cors="" Get "https://fred.stlouisfed.org/graph/fredgraph.csv?id=CPIAUCSL,UNRATE,GDPNOW,WALCL&cosd=2025-01-01": context deadline exceeded (Client.Timeout exceeded while awaiting headers) said ""
-fred_s                 0  60036ms         0       23 da39a3ee5e6b4b0d3255bfef95601890afd80709  cors="" Get "https://fred.stlouisfed.org/searchresults/?st=copper+price": context deadline exceeded (Client.Timeout exceeded while awaiting headers) said ""
-fred_c                 0  60000ms         0       23 da39a3ee5e6b4b0d3255bfef95601890afd80709  cors="" Get "https://fred.stlouisfed.org/releases/calendar?ve=2027-01-09&view=week&vs=2027-01-04": context deadline exceeded (Client.Timeout exceeded while awaiting headers) said ""
-fred_w                 0  60054ms         0       23 da39a3ee5e6b4b0d3255bfef95601890afd80709  cors="" Get "https://fred.stlouisfed.org/graph/fredgraph.csv?id=WCESTUS1": context deadline exceeded (Client.Timeout exceeded while awaiting headers) said ""
-fred_k                 0  60058ms         0       23 da39a3ee5e6b4b0d3255bfef95601890afd80709  cors="" Get "https://fred.stlouisfed.org/series/PCOPPUSDM": context deadline exceeded (Client.Timeout exceeded while awaiting headers) said ""
+go h2 own name 200 53644 bytes <nil> 1076ms "PK\x03\x04\x14\x00\x00\x00\b\x00̀\x9f]a\xbb\xfeM\x93\x01\x00\x00\xb7\x04\x00\x00\n\x00\x00\x00README.txt\xbd\x93=o\xdb0\x10\x86w\xfe\x8a\x17\xe8jْ\nd\xd0\xe6\xcf\u0600"
+go h1 own name 200 53644 bytes <nil> 73ms "PK\x03\x04\x14\x00\x00\x00\b\x00̀\x9f]a\xbb\xfeM\x93\x01\x00\x00\xb7\x04\x00\x00\n\x00\x00\x00README.txt\xbd\x93=o\xdb0\x10\x86w\xfe\x8a\x17\xe8jْ\nd\xd0\xe6\xcf\u0600"
+go h2 +address 200 53644 bytes <nil> 50ms "PK\x03\x04\x14\x00\x00\x00\b\x00̀\x9f]a\xbb\xfeM\x93\x01\x00\x00\xb7\x04\x00\x00\n\x00\x00\x00README.txt\xbd\x93=o\xdb0\x10\x86w\xfe\x8a\x17\xe8jْ\nd\xd0\xe6\xcf\u0600"
+go h1 +address 200 53644 bytes <nil> 28ms "PK\x03\x04\x14\x00\x00\x00\b\x00̀\x9f]a\xbb\xfeM\x93\x01\x00\x00\xb7\x04\x00\x00\n\x00\x00\x00README.txt\xbd\x93=o\xdb0\x10\x86w\xfe\x8a\x17\xe8jْ\nd\xd0\xe6\xcf\u0600"
+go h2 plain Get "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DGS10,DGS2,BAMLH0A0HYM2&cosd=2026-06-01": stream error: stream ID 5; INTERNAL_ERROR; received from peer 39
+go h1 plain Get "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DGS10,DGS2,BAMLH0A0HYM2&cosd=2026-06-01": context deadline exceeded (Client.Timeout exceeded while awaiting headers) 14000
+curl own name 0 53650 b'\x00\x00\n200 2' b'PK\x03\x04\x14\x00\x00\x00\x08\x00\xcd\x80\x9f]a\xbb\xfeM\x93\x01\x00\x00\xb7\x04\x00\x00\n\x00\x00\x00README.txt\xbd\x93=o\xdb0\x10\x86w\xfe' b'' 2.1
+curl quarterdeck 92 6 b'\n000 0' b'\n000 0' b'curl: (92) HTTP/2 stream 1 was not closed cleanly: INTERNAL_ERROR (err 2)\n' 0.1
+curl h1 0 53652 b'\n200 1.1' b'PK\x03\x04\x14\x00\x00\x00\x08\x00\xcd\x80\x9f]a\xbb\xfeM\x93\x01\x00\x00\xb7\x04\x00\x00\n\x00\x00\x00README.txt\xbd\x93=o\xdb0\x10\x86w\xfe' b'' 2.2
+fred1 200 72418 1.0 b'PK\x03\x04\x14\x00\x00\x00\x08\x00\xd7\x80\x9f]\xa8%\x05*\xb4\x01\x00\x00f\x05\x00\x00\n\x00\x00\x00README.txt\xbdT\xcbn\xdb0\x10\xbc\xf3+\x06\xe8\xd5\xb2%\x15\xc8\xc17?'
+fred5 200 12911 0.6 b'PK\x03\x04\x14\x00\x00\x00\x08\x00\xd8\x80\x9f]\x9d(@m\xf4\x01\x00\x00\x08\x05\x00\x00\n\x00\x00\x00README.txt\xbdS\xd1n\xda0\x14}\xf7W\x1ci/\x9b\x94\xd0@\xab\x8aF'
+fred_s 200 167111 0.3 b'<!DOCTYPE html>\n<html lang="en">\n<head>\n    <meta http-equiv'
+fred_c 200 71129 1.3 b'<!DOCTYPE html>\n<html lang="en">\n<head>\n    <meta http-equiv'
+fred_w 404 29438 0.3 b'<!DOCTYPE html>\r\n<html lang="en">\r\n<head>\r\n    <meta charset'
+eia_w 403 12194 0.2 b'<!DOCTYPE html>\n<html lang="en">\n<head>\n    <meta charset="U'
+aw 200 3487 0.3 b'{\n  "object": "list",\n  "data": [\n    {\n      "start_timesta'
+ech 200 1792 10.9 b'{"license_info":"CC BY 4.0 (creativecommons.org/licenses/by/'
+bls 200 9696 0.2 b'{"status":"REQUEST_SUCCEEDED","responseTime":17,"message":[]'
+bis1 503 2503 1.4 b'<html>\r\n  <head>\r\n    <meta name="viewport" content="width=d'
+fed_h15 200 3959 0.2 b'"Series Description","Market yield on U.S. Treasury securiti'
+boc 200 481 0.2 b'\xef\xbb\xbf"TERMS AND CONDITIONS"\r\n"https://www.bankofcanada.ca/term'
 
-real	7m19.773s
-user	0m33.056s
-sys	0m6.520s
+real	0m50.647s
+user	0m21.205s
+sys	0m4.006s
